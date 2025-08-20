@@ -1,0 +1,403 @@
+{
+  "sections": {
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Health Care Professionals",
+            "button_link": "shopify:\/\/pages\/healthcare-professionals",
+            "button_new": true,
+            "button_id": "rich_text_trigger",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1"
+      ],
+      "settings": {
+        "desktop_content_position": "right",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_gpfAHp": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_T8wLnN": {
+          "type": "heading",
+          "settings": {
+            "heading": "Enhance Patient Outcomes",
+            "heading_tag": "h1",
+            "heading_color": "heading_color_white",
+            "heading_size": "h0"
+          }
+        },
+        "text_zxCepQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Are you a health care provider passionate about helping patients with GI disorders? Are you interested in furthering education and awareness of the clinically proven power of elemental diets? Learn more about the mBIOTA HCP Partners program <\/p>",
+            "rich_content_area": "",
+            "text_style": "subtitle"
+          }
+        }
+      },
+      "block_order": [
+        "heading_T8wLnN",
+        "text_zxCepQ"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "no_custom_class",
+        "image": "shopify:\/\/shop_images\/affiliate_1.png",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-84c33976-0327-4766-9571-b7d98921a76c",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_xGmQEd": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_GRwCrn": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h2>At mBIOTA Labs, we believe that informed health care providers are the cornerstone of patient wellness, especially in the realm of GI health. Our HCP Partners Program is designed to support health care professionals who are passionate about offering the best possible care through the use of elemental diets.<\/h2>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_BCKLDf": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h2>mBIOTA Elemental™ represents a significant advancement in nutritional therapy for patients with gastrointestinal disorders. As a health care provider, you understand the importance of recommending products that are both effective and backed by clinical evidence.<\/h2><h2><\/h2><h2>By joining our HCP Partners Program you can:<\/h2>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_DPRP9y": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h2><strong>Advance patient care<\/strong><\/h2><h2>Recommend a product that has been meticulously formulated to support patients with GI disorders, offering a scientifically-backed solution to improve their quality of life.<\/h2><h2><strong>Promote evidence-based practices<\/strong><\/h2><h2>Access a wealth of educational resources, clinical data, and support tools to enhance your understanding of elemental diets and how they can benefit your patients.<\/h2><h2><\/h2><h2><strong>Be a leader in your field<\/strong><\/h2><h2><\/h2><h2>Position yourself as an advocate for cutting-edge nutritional therapies by staying informed and recommending a product that aligns with the latest advancements in GI health.<\/h2><p><\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_GRwCrn",
+        "column_BCKLDf",
+        "column_DPRP9y"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "HCP Partners Program",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 16,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "multicolumn_xWPE4B": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_MHBYrV": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>1. Apply to Join<\/strong>",
+            "text": "<p>Complete our application form, sharing your background in GI care and your interest in elemental diets.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_BredeN": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>2. Get Approved<\/strong>",
+            "text": "<p>Once approved, you’ll receive access to our partner portal, a unique partner link, and exclusive provider reference code for your patients.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_b3UiKe": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>3. Start Recommending<\/strong>",
+            "text": "<p>Use your expertise to educate your patients about the benefits of mBIOTA Elemental™, whether in your practice, through seminars, or on your online platforms. Every time someone makes a purchase through your link, you’ll earn a commission.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_MHBYrV",
+        "column_BredeN",
+        "column_b3UiKe"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "<strong>How it works<\/strong>",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "inverse",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 0,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "multicolumn_j6GcfU": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_LtxGbj": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h2>Enjoy regular payouts as you continue to recommend a product that makes a real difference.  Our partner portal lets you track your referrals and earnings in real-time, ensuring transparency and ease of use.<\/h2>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_7AWWx8": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_LtxGbj",
+        "column_7AWWx8"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "inverse",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 4,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "image_with_text_cJzec9": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_mqdP8g": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to join us?",
+            "heading_tag": "h2",
+            "heading_color": "heading_color_white",
+            "heading_size": "h1"
+          }
+        },
+        "text_jXxmNk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you are committed to improving patient care through advanced nutritional solutions and want to be part of a community dedicated to furthering knowledge and awareness of elemental diets, apply now to become a mBIOTA HCP Program Partner.<\/p>",
+            "rich_content_area": "",
+            "text_style": "body"
+          }
+        },
+        "button_MCaLCH": {
+          "type": "button",
+          "settings": {
+            "button_label": "Apply Now",
+            "button_link": "https:\/\/affiliate.mbiota.com\/register",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_mqdP8g",
+        "text_jXxmNk",
+        "button_MCaLCH"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "no_custom_class",
+        "image": "shopify:\/\/shop_images\/mBIOTA_12835.sRGB.web.jpg",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-ec4720c1-fbbd-4ecc-baa4-7b9a1dae5fc1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "8ac95b1d-6853-4961-903c-4d4ade8320a3": {
+      "type": "collapsible-content",
+      "blocks": {
+        "template--21199106769173__8ac95b1d-6853-4961-903c-4d4ade8320a3-collapsible_row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is the Elemental Diet?",
+            "icon": "none",
+            "row_content": "<p><strong>The Elemental Diet is designed to treat certain gastrointestinal diseases.<\/strong><\/p><p>The Elemental Diet is designed to treat certain gastrointestinal diseases. A liquid-only formula that provides complete nutrition in its most fundamental form. This type of predigested nutrition can easily be absorbed in the upper intestine, which gives the lower GI tract a chance to recover from illness and calm inflammation.<\/p>",
+            "page": ""
+          }
+        },
+        "template--21199106769173__8ac95b1d-6853-4961-903c-4d4ade8320a3-collapsible_row-2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How Does it Work?",
+            "icon": "none",
+            "row_content": "<p><strong>This form of predigested nutrition is easily absorbed in the upper intestine, which gives the lower GI tract a chance to recover from illness and calm inflammation. It normally takes two weeks to see favorable results.<\/strong><\/p><p>While mBIOTA Elemental ™ does not require a prescription from your doctor, it is best used under medical supervision.<\/p><h6><a href=\"\/products\/mbiota-elemental-diet-power-original-flavor\" title=\"mBIOTA Elemental Diet Power | Original Flavor\">Learn More<\/a><\/h6>",
+            "page": ""
+          }
+        },
+        "template--21199106769173__8ac95b1d-6853-4961-903c-4d4ade8320a3-collapsible_row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What Conditions are Covered?",
+            "icon": "none",
+            "row_content": "<p><strong>Elemental Diet improves symptoms of SIBO, IBS, and other IDS ailments, such as Crohn’s Disease.<\/strong><\/p><h6><a href=\"#\" title=\"#\">Learn More<\/a><\/h6>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__8ac95b1d-6853-4961-903c-4d4ade8320a3-collapsible_row-1",
+        "template--21199106769173__8ac95b1d-6853-4961-903c-4d4ade8320a3-collapsible_row-2",
+        "template--21199106769173__8ac95b1d-6853-4961-903c-4d4ade8320a3-collapsible_row-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "collapsible_desktop_content_class": "no_custom_class",
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 100,
+        "padding_bottom": 96
+      }
+    },
+    "1704409090c569390b": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "b0c0ecac-5591-4e06-9375-bf1fd92a0536": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21301996650773__b0c0ecac-5591-4e06-9375-bf1fd92a0536-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Better Taste.  Better Results.",
+            "heading_size": "h1"
+          }
+        },
+        "template--21301996650773__b0c0ecac-5591-4e06-9375-bf1fd92a0536-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A truly palatable Elemental Diet is finally here.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--21301996650773__b0c0ecac-5591-4e06-9375-bf1fd92a0536-heading-1",
+        "template--21301996650773__b0c0ecac-5591-4e06-9375-bf1fd92a0536-text-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f",
+    "image_with_text_gpfAHp",
+    "multicolumn_xGmQEd",
+    "multicolumn_xWPE4B",
+    "multicolumn_j6GcfU",
+    "image_with_text_cJzec9",
+    "main",
+    "8ac95b1d-6853-4961-903c-4d4ade8320a3",
+    "1704409090c569390b",
+    "b0c0ecac-5591-4e06-9375-bf1fd92a0536"
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "sections": {
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Health Care Professionals",
+            "button_link": "shopify:\/\/pages\/healthcare-professionals",
+            "button_new": true,
+            "button_id": "rich_text_trigger",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1"
+      ],
+      "settings": {
+        "desktop_content_position": "right",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "43fbdf17-7d13-4742-a0d3-db4bbe017bd7": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Suffering from SIBO or IMO? <strong>Better days are possible.<\/strong>",
+            "heading_tag": "h1",
+            "heading_color": "heading_color_white",
+            "heading_size": "h1"
+          }
+        },
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p><br\/>Elemental diets are clinically proven to help patients reduce symptoms of GI distress and eradicate disruptor bacteria contributing to Small Intestinal Bacterial Overgrowth (SIBO) and Intestinal Methanogen Overgrowth (IMO) in a matter of days.<br\/><br\/>An elemental diet is a temporary liquid diet that provides essential nutrients in their purest, most “elemental” forms. Proteins, fats, and carbohydrates absorb into the first 2-4 feet of the small intestine with almost no digestive effort, allowing your gut to rest, recover, <strong>and<\/strong> <strong>starve off the excess bacteria that may be causing your distress and discomfort.<\/strong><\/p><p><br\/><\/p><p>Elemental diets give your body a break by nourishing it with what it needs to function and nothing more – no additives, no allergens, no distractions. It’s a natural, nutritional way for patients to fight back against SIBO and IMO and start living life again.<br\/><\/p>",
+            "rich_content_area": "",
+            "text_style": "body"
+          }
+        },
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Discover the difference",
+            "button_link": "#",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-heading-1",
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-text-1",
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-button-1"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "custom_full_width",
+        "image": "shopify:\/\/shop_images\/better_days_are_possible_1.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "inverse",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "be51e100-0066-4c28-93a2-1af331040d42": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--21309926801685__be51e100-0066-4c28-93a2-1af331040d42-column-1": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h2>While the efficacy of antibiotics for SIBO and IMO hover around 50% or less, a 2023 clinical trial at Cedars-Sinai in Los Angeles put mBIOTA Elemental™ to the test for patients with SIBO, IMO, and a combination of both. The results were undeniable: <\/h2>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_wiKwWP": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h2><strong>The mBIOTA Elemental™ diet was 83% successful in eradicating SIBO overall, across all patient types.  <\/strong><\/h2>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--21309926801685__be51e100-0066-4c28-93a2-1af331040d42-column-1",
+        "column_wiKwWP"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "An elemental diet isn't another trendy cleanse or fad diet –<strong> it's a clinically proven, medical-grade solution for SIBO and IMO.¹ <\/strong>",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 0,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "image_banner_hVijwh": {
+      "type": "image-banner",
+      "settings": {
+        "desktop_heading": "no_custom_heading",
+        "image": "shopify:\/\/shop_images\/cohorts-1_1cd76c90-6132-44e3-b93d-60a6d893f1ba.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "multicolumn_bQdFWt": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_Ja3Uyw": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h2>These findings support hundreds of other clinical studies (across five decades) that have also found that elemental diets can relieve symptoms of GI conditions like IMO and SIBO.²<\/h2>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_6KBJBj": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Ja3Uyw",
+        "column_6KBJBj"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "",
+        "disclaimer_text": "References: 1. Rezaie, A., et al., Effect, Tolerability, and Safety of Exclusive Palatable Elemental Diet in Patients with Intestinal Microbial Overgrowth, Clinical Gastroenterology and Hepatology (2025), doi: https:\/\/doi.org\/10.1016\/j.cgh.2025.03.002. 2. Nasser, J., Mehravar, S., Pimentel, M. et al. Elemental Diet as a Therapeutic Modality: A Comprehensive Review. Dig Dis Sci (2024). https:\/\/doi.org\/10.1007\/s10620-024-08543-1.",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "Get Started",
+        "button_link": "shopify:\/\/pages\/shop-all-plans",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "8624a51d-54c9-4e9f-9fcb-580133a29cef": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Relief is within your reach",
+            "heading_tag": "h2",
+            "heading_color": "heading_color_white",
+            "heading_size": "h1"
+          }
+        },
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Even when SIBO and IMO patients do not fully enter remission, they can feel relief by taking a course of elemental diet. In the same clinical trial, over 80% of patients who finished two weeks of exclusive elemental diet experienced symptom improvement and <strong>reported feeling better<\/strong>.<\/p>",
+            "rich_content_area": "",
+            "text_style": "body"
+          }
+        },
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Get Relief",
+            "button_link": "shopify:\/\/pages\/shop-all-plans",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-heading-1",
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-text-1",
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-button-1"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "custom_full_width",
+        "image": "shopify:\/\/shop_images\/relief_within_reach.png",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-3",
+        "color_scheme": "scheme-ec4720c1-fbbd-4ecc-baa4-7b9a1dae5fc1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_6frbpV": {
+      "type": "multicolumn",
+      "settings": {
+        "color_hex": "",
+        "title": "",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "shopify:\/\/pages\/shop-all-plans",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 0,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "multirow_tKkByC": {
+      "type": "multirow",
+      "blocks": {
+        "row_twLxaV": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Median_Change.png",
+            "caption": "Clinically effective symptom reduction",
+            "heading": "<strong>Trial participants on average reported up to a 82% reduction in the 12 most common symptoms of GI disorders<\/strong>",
+            "text": "<h2>And when researchers followed up two weeks after the diet was completed, patients continued to report improved symptoms. <strong>Their relief had staying power. <\/strong><\/h2>",
+            "button_label": "Get Started",
+            "button_link": "shopify:\/\/pages\/shop-all-plans"
+          }
+        }
+      },
+      "block_order": [
+        "row_twLxaV"
+      ],
+      "settings": {
+        "image_height": "adapt",
+        "desktop_image_width": "medium",
+        "heading_size": "h2",
+        "text_style": "body",
+        "button_style": "primary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-right",
+        "section_color_scheme": "scheme-1",
+        "row_color_scheme": "scheme-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 16,
+        "padding_bottom": 16
+      }
+    },
+    "multicolumn_ErUc84": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_CKzCHQ": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h2>We’ve known for a long time that elemental diets work. However, they used to taste so bad that people refused to drink them, so doctors stopped considering them a viable option. But not anymore…<\/h2>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_4mHiaJ": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_CKzCHQ",
+        "column_4mHiaJ"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "<strong>Most patients have never heard of elemental diets for one simple reason<\/strong>",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "multirow_KBBd6Y": {
+      "type": "multirow",
+      "blocks": {
+        "row_tqfBTm": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mBIOTA_12850.sRGB.web.jpg",
+            "caption": "The mBIOTA Elemental solution",
+            "heading": "An easily drinkable elemental diet is here",
+            "text": "<p>Perfected in two flavors, Original Tropical Vanilla and Orange, the truly palatable taste transforms the patient experience. In the same clinical study, patients overwhelmingly preferred the taste of mBIOTA Elemental™ to the market leading competitor on all taste metrics:<\/p><ul><li>Overall impression and appearance<\/li><li>Taste and aftertaste<\/li><li>Smell and consistency<\/li><\/ul>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_tqfBTm"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "scheme-2",
+        "row_color_scheme": "scheme-2",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_Vd3RHw": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_xJHEFM": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<h2>Just a few years ago, Krystyna Houser found herself in a place that you may be familiar with: struggling with the debilitating effects of a GI disorder. The constant discomfort, the endless visits to doctors, and the frustration of not finding relief were overwhelming and exhausting.<\/h2><h2>In her quest for answers, she met two pioneering gastroenterologists, Dr. Mark Pimentel and Dr. Ali Rezaie, who taught her about elemental diets. She felt hope for the first time in a long time, and decided to give one a try. It tasted horrendous.<\/h2><h2><\/h2><h2>Krystyna was desperate for relief, but drinking something so unpleasant made an already hard situation even more daunting. She knew there had to be a better way. <\/h2><h2>Krystyna Houser founded mBIOTA Labs to pursue better solutions for other people like her who suffered from debilitating GI issues. <\/h2><h2>Partnering with Dr. Pimentel, Dr. Rezaie, and food scientists, she set out on a mission to create an elemental diet that was not only effective, but tasted good too.<\/h2>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_6VJVV7": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_xJHEFM",
+        "column_6VJVV7"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "For the mBIOTA Labs team, <strong>taste is personal.            <\/strong>",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "Order Yours Now",
+        "button_link": "shopify:\/\/pages\/shop-all-plans",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "multirow_3nEe6W": {
+      "type": "multirow",
+      "blocks": {
+        "row_yi7YX4": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/food_science_46e9ebb8-a36d-4bfa-8676-a6a661736b12.png",
+            "caption": "Backed by Science",
+            "heading": "Developed in partnership with world-leading gastroenterologists and innovative food scientists",
+            "text": "<ul><li><strong>Dr. Mark Pimentel,<\/strong> a pioneering expert in IBS and executive director of the prestigious MAST Program at Cedars-Sinai Hospital. His research led to the first-ever blood tests for IBS, with ibs-smart®, the only licensed and patented serologic diagnostic for IBS. <\/li><li><strong>Dr. Ali Rezaie,<\/strong> medical director of the GI Motility Program at Cedars-Sinai. To date, Dr. Rezaie has published more than 100 peer-reviewed papers that have been cited over 7,000 times. His research focuses on the microbiome, IBS, SIBO, and more.<\/li><\/ul>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_6P3e8z": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mBIOTA_12349.sRGB.web_1.jpg",
+            "caption": "Better Taste, Better Results",
+            "heading": "Unlock the power of medical nutrition",
+            "text": "<p>A typical course of an exclusive elemental diet ranges from 2-4 weeks but it can also be used to provide supplemental nutrition in various durations. The duration of the diet will depend on your symptoms and the individual recommendations made by your health professional.<\/p><p>mBIOTA Elemental™ was the formula successfully used in the 2023 clinical trial at Cedars-Sinai Los Angeles where 80% of patients reported improvement in symptoms, and 83% of patients successfully eradicated their SIBO. 100% of trial participants made it to the end, finishing two weeks of exclusive mBIOTA Elemental™.<strong> <\/strong>This has never been accomplished by any other elemental diet product.<\/p><p>Relief is possible for you, too.<\/p>",
+            "button_label": "Order Now",
+            "button_link": "shopify:\/\/collections\/shop-all-plans"
+          }
+        }
+      },
+      "block_order": [
+        "row_yi7YX4",
+        "row_6P3e8z"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "primary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_Ugfyam": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_XcJPg9": {
+          "type": "heading",
+          "settings": {
+            "heading": "Unlock the power of medical nutrition",
+            "heading_tag": "h2",
+            "heading_color": "heading_color_white",
+            "heading_size": "h1"
+          }
+        },
+        "text_DMaY9t": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A typical course of an exclusive elemental diet ranges from 2-4 weeks but it can also be used to provide supplemental nutrition in various durations. The duration of the diet will depend on your symptoms and the individual recommendations made by your health professional.<\/p><p>mBIOTA Elemental™ was the formula used in the clinical trial where 80% of patients found relief from chronic symptoms, and 83% of patients eradicated their SIBO. <\/p>",
+            "rich_content_area": "",
+            "text_style": "body"
+          }
+        },
+        "button_htqGEm": {
+          "type": "button",
+          "settings": {
+            "button_label": "Relief is possible for you, too",
+            "button_link": "shopify:\/\/pages\/shop-all-plans",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_XcJPg9",
+        "text_DMaY9t",
+        "button_htqGEm"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "custom_full_width",
+        "image": "shopify:\/\/shop_images\/medical_nutrition.png",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-3",
+        "color_scheme": "inverse",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "20bee824-9b21-4b36-bc51-6fd784dccaee": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Unlock the power of medical nutrition",
+        "custom_mbe_template": "custom_mbe_yes",
+        "heading_size": "h1",
+        "description": "<p>A typical course of an exclusive elemental diet ranges from 2-4 weeks but it can also be used to provide supplemental nutrition in various durations. The duration of the diet will depend on your symptoms and the individual recommendations made by your health professional.<\/p><p>mBIOTA Elemental™ was the formula used in the clinical trial where 80% of patients found relief from chronic symptoms, and 83% of patients eradicated their SIBO.<\/p>",
+        "show_description": false,
+        "description_style": "body",
+        "collection_shop_btn": "Relief is possible for you, too",
+        "collection_shop_btn_url": "shopify:\/\/collections\/shop-all-plans",
+        "collection": "",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "03ec9728-b8dc-4e34-b920-cd9d22eb86bd": {
+      "type": "newsletter",
+      "blocks": {
+        "template--21199106769173__03ec9728-b8dc-4e34-b920-cd9d22eb86bd-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Stay in <strong>touch<\/strong>",
+            "heading_size": "h0"
+          }
+        },
+        "template--21199106769173__03ec9728-b8dc-4e34-b920-cd9d22eb86bd-email_form-1": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--21199106769173__03ec9728-b8dc-4e34-b920-cd9d22eb86bd-heading-1",
+        "template--21199106769173__03ec9728-b8dc-4e34-b920-cd9d22eb86bd-email_form-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-04503f3c-0db9-4f6d-879a-a1dd3e99ba82",
+        "height": "adapt",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_left": 0,
+        "padding_right": 0
+      }
+    },
+    "3fadee93-be1b-4f88-92d6-37d762c50d6b": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Better Taste. Better Results.",
+            "heading_size": "h1"
+          }
+        },
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A truly palatable Elemental Diet is finally here.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-heading-1",
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-text-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f",
+    "43fbdf17-7d13-4742-a0d3-db4bbe017bd7",
+    "be51e100-0066-4c28-93a2-1af331040d42",
+    "image_banner_hVijwh",
+    "multicolumn_bQdFWt",
+    "8624a51d-54c9-4e9f-9fcb-580133a29cef",
+    "multicolumn_6frbpV",
+    "multirow_tKkByC",
+    "multicolumn_ErUc84",
+    "main",
+    "multirow_KBBd6Y",
+    "multicolumn_Vd3RHw",
+    "multirow_3nEe6W",
+    "image_with_text_Ugfyam",
+    "20bee824-9b21-4b36-bc51-6fd784dccaee",
+    "03ec9728-b8dc-4e34-b920-cd9d22eb86bd",
+    "3fadee93-be1b-4f88-92d6-37d762c50d6b"
+  ]
+}

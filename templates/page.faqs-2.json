@@ -1,0 +1,131 @@
+{
+  "sections": {
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Info For Health Care Professionals >",
+            "button_link": "shopify:\/\/pages\/healthcare-professionals",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1"
+      ],
+      "settings": {
+        "desktop_content_position": "right",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "8624a51d-54c9-4e9f-9fcb-580133a29cef": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Frequently Asked Questions",
+            "heading_size": "h1"
+          }
+        },
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Have a question about mBIOTA™ Elemental? We're here to help. Search below and review answers to frequently asked questions below. Still need help? Feel free to <a href=\"\/pages\/contact\" title=\"Contact Us\">contact us<\/a> for more information or assistance.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "#",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-heading-1",
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-text-1",
+        "template--21199106769173__8624a51d-54c9-4e9f-9fcb-580133a29cef-button-1"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Mulit-08.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "scheme-ec4720c1-fbbd-4ecc-baa4-7b9a1dae5fc1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 96,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_tM8xET": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<p class=\"page-width\">[ddshop-faq]<\/p>",
+        "color_scheme": "",
+        "padding_top": 60,
+        "padding_bottom": 52
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "3fadee93-be1b-4f88-92d6-37d762c50d6b": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Better Taste. Better Results.",
+            "heading_size": "h1"
+          }
+        },
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A truly palatable Elemental Diet is finally here.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-heading-1",
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-text-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f",
+    "8624a51d-54c9-4e9f-9fcb-580133a29cef",
+    "custom_liquid_tM8xET",
+    "main",
+    "3fadee93-be1b-4f88-92d6-37d762c50d6b"
+  ]
+}

@@ -1,0 +1,42 @@
+.list-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+@media only screen and (max-width: 989px) {
+  .list-social {
+    justify-content: flex-start;
+  }
+}
+
+.list-social__item .icon {
+  /* #region mBIOTA Elemental */
+  height: 2.6rem;
+  width: 2.6rem;
+  /* #endregion */   
+}
+
+.list-social__link {
+  align-items: center;
+  display: flex;
+  /* #region mBIOTA Elemental */
+  padding: 1.1rem 1rem;
+  color: #fff;
+  /* #endregion */   
+}
+
+.utility-bar .list-social__link {
+  padding: 0 0.8rem;
+  height: 3.8rem;
+}
+
+.list-social__link:hover .icon {
+  transform: scale(1.07);
+}
+
+@media only screen and (max-width: 989px) {
+  .list-social .list-social__item:first-child a {
+   padding-left: 0;
+  }
+}

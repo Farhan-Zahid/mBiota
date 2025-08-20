@@ -1,0 +1,319 @@
+{
+  "sections": {
+    "6cece029-25df-4b48-b6e8-6612269c1f18": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21281917403413__6cece029-25df-4b48-b6e8-6612269c1f18-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Health Care Professionals",
+            "button_link": "shopify:\/\/pages\/healthcare-professionals",
+            "button_new": true,
+            "button_id": "rich_text_trigger",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21281917403413__6cece029-25df-4b48-b6e8-6612269c1f18-button-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "5d470873-b3c1-4e1d-9f0b-e524d8b90046": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--21281917403413__5d470873-b3c1-4e1d-9f0b-e524d8b90046-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Elemental Diets",
+            "heading_tag": "h1",
+            "heading_color": "heading_color_white",
+            "heading_size": "h0"
+          }
+        },
+        "template--21281917403413__5d470873-b3c1-4e1d-9f0b-e524d8b90046-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Over more than 50 years and across hundreds of clinical studies, doctors and scientists have demonstrated the clinical effectiveness of elemental diets for the nutritional management of a variety of health conditions. <\/p><p>However due to the traditionally unpalatable taste, it was close to impossible to achieve meaningful patient compliance…until now.<\/p>",
+            "rich_content_area": "",
+            "text_style": "body"
+          }
+        },
+        "d8d95894-13dd-4d70-a11d-550fa0456c81": {
+          "type": "button",
+          "settings": {
+            "button_label": "The mBIOTA Elemental Difference",
+            "button_link": "shopify:\/\/pages\/shop-all-plans",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21281917403413__5d470873-b3c1-4e1d-9f0b-e524d8b90046-heading-1",
+        "template--21281917403413__5d470873-b3c1-4e1d-9f0b-e524d8b90046-text-1",
+        "d8d95894-13dd-4d70-a11d-550fa0456c81"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "custom_full_width",
+        "image": "shopify:\/\/shop_images\/elemental_diet_powder.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "inverse",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "6a7398b6-5edf-4d5b-8067-0411083da167": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--21281917403413__6a7398b6-5edf-4d5b-8067-0411083da167-column-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/woman-with-elemental-diet-bottle-2.png",
+            "title": "What is an Elemental Diet?",
+            "text": "<p>Elemental diets are formulas comprised of pre-digested nutrients, including amino acids, monosaccharides, vitamins, and minerals. These diets facilitate rapid absorption within the first 2-4 feet of the small intestine, minimizing digestive workload and optimizing nutrient uptake. This composition is particularly advantageous for patients with compromised digestive function, and has been confirmed across multiple clinical studies for various GI disorders.<\/p>",
+            "link_label": "Learn About mBIOTA Elemental™",
+            "link": "shopify:\/\/products\/elemental-diet"
+          }
+        },
+        "template--21281917403413__6a7398b6-5edf-4d5b-8067-0411083da167-column-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/woman_with_IBS_and_SIBO.png",
+            "title": "What Can Elemental Diets Be Used For?",
+            "text": "<p>Elemental diets have many health applications and are most commonly used for the dietary management of gastrointestinal (GI) dysfunction.  <\/p><p>Published clinical studies have demonstrated the effectiveness of elemental diets for the nutritional management of IBS, SIBO, IBD and Crohn's Disease.<\/p><p><\/p><p><\/p>",
+            "link_label": "More About Uses of Elemental Diets",
+            "link": "shopify:\/\/pages\/conditions"
+          }
+        },
+        "template--21281917403413__6a7398b6-5edf-4d5b-8067-0411083da167-column-3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mbiota-elemental-diet-patient-2.png",
+            "title": "What is the mBIOTA Elemental™ Difference?",
+            "text": "<p>mBIOTA Elemental™ revolutionizes elemental diets.  Our two highly palatable flavors, Original and Orange, significantly improve patient experience.  Developed by leading gastroenterologists and food scientists, mBIOTA Elemental™ was successfully used in the first prospective clinical trial of elemental diet for SIBO and IMO patients. 100% of the patients enrolled completed the full two-week course of exclusive elemental diet, something never before achieved in trials using other elemental diets.<\/p>",
+            "link_label": "Try mBIOTA Elemental™",
+            "link": "shopify:\/\/pages\/shop-all-plans"
+          }
+        }
+      },
+      "block_order": [
+        "template--21281917403413__6a7398b6-5edf-4d5b-8067-0411083da167-column-1",
+        "template--21281917403413__6a7398b6-5edf-4d5b-8067-0411083da167-column-2",
+        "template--21281917403413__6a7398b6-5edf-4d5b-8067-0411083da167-column-3"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "Elemental Diets at a Glance",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_no_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-8601d937-2b6e-436a-94b7-86642a07fe25",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_left": 0,
+        "padding_right": 0
+      }
+    },
+    "26987273-75a3-4980-83e9-a997ee22ce28": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--21281917403413__26987273-75a3-4980-83e9-a997ee22ce28-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "heading_tag": "h2",
+            "heading_color": "heading_color_grey",
+            "heading_size": "h1"
+          }
+        },
+        "template--21281917403413__26987273-75a3-4980-83e9-a997ee22ce28-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>An elemental diet typically lasts for two weeks during which it is your sole source of nutrition.  <\/h2>",
+            "rich_content_area": "The mBIOTA Elemental™ diet is available in two flavors, Original Tropical Vanilla, and Orange, and the average user drinks six (300kcal each) shakes a day for two weeks.",
+            "text_style": "body"
+          }
+        },
+        "template--21281917403413__26987273-75a3-4980-83e9-a997ee22ce28-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21281917403413__26987273-75a3-4980-83e9-a997ee22ce28-heading-1",
+        "template--21281917403413__26987273-75a3-4980-83e9-a997ee22ce28-text-1",
+        "template--21281917403413__26987273-75a3-4980-83e9-a997ee22ce28-button-1"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "no_custom_class",
+        "image": "shopify:\/\/shop_images\/women_enjoying_mbiota_elemental_diet.png",
+        "height": "adapt",
+        "desktop_image_width": "large",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-ec4720c1-fbbd-4ecc-baa4-7b9a1dae5fc1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "0dcaa6f7-0ac9-4a54-b98b-a9712dde76d3": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--21281917403413__0dcaa6f7-0ac9-4a54-b98b-a9712dde76d3-column-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Sachets_Icon_on_Blue_a80e84ae-6884-4615-823b-b7b796b2bbb6.png",
+            "title": "Grab-and-Go Sachets",
+            "text": "<p>mBIOTA Elemental™ diet powder comes in single serving sachets so not only is there no measuring but you can easily take them with you anywhere in your day.<\/p>",
+            "link_label": "",
+            "link": "shopify:\/\/products\/elemental-diet"
+          }
+        },
+        "template--21281917403413__0dcaa6f7-0ac9-4a54-b98b-a9712dde76d3-column-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Taste_Icon_on_Blue_e23d95b6-938e-44c7-b97c-b21fb8bee802.png",
+            "title": "Great Taste",
+            "text": "<p>We spent two years working with some of the best food scientists to solve the taste problem with traditional elemental diets.  The result: an easily drinkable shake.<\/p>",
+            "link_label": "",
+            "link": "shopify:\/\/products\/elemental-diet"
+          }
+        },
+        "template--21281917403413__0dcaa6f7-0ac9-4a54-b98b-a9712dde76d3-column-3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Flavour4_Icon_on_Blue_0f5318ff-fb5a-4cc6-b51b-e55c0325b0ca.png",
+            "title": "Multiple Flavors",
+            "text": "<p>To make your two week liquid diet easier, we created two flavors to choose from. Pick your favorite or try one week of each with our \"Mixed\" flavor option. <\/p>",
+            "link_label": "",
+            "link": "shopify:\/\/products\/elemental-diet"
+          }
+        },
+        "41463846-829c-4c91-aa57-89f542e3b795": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Plan_Icon_on_Blue_7c1ca381-b72c-41da-b954-706f668368d7.png",
+            "title": "Complete 2 Week Plan",
+            "text": "<p>You will receive everything you need for a two week diet, including our detailed Welcome Guide with tips and tricks, as well as two steel shaker  bottles and blender balls.<\/p>",
+            "link_label": "",
+            "link": "shopify:\/\/products\/elemental-diet"
+          }
+        }
+      },
+      "block_order": [
+        "template--21281917403413__0dcaa6f7-0ac9-4a54-b98b-a9712dde76d3-column-1",
+        "template--21281917403413__0dcaa6f7-0ac9-4a54-b98b-a9712dde76d3-column-2",
+        "template--21281917403413__0dcaa6f7-0ac9-4a54-b98b-a9712dde76d3-column-3",
+        "41463846-829c-4c91-aa57-89f542e3b795"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "mBIOTA Elemental™ Makes It Easy",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "inverse",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 88,
+        "padding_bottom": 88,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "439f4d46-2b19-4716-ba2e-8417054d0ebf": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21281917403413__439f4d46-2b19-4716-ba2e-8417054d0ebf-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Better Taste. Better Results.",
+            "heading_size": "h1"
+          }
+        },
+        "template--21281917403413__439f4d46-2b19-4716-ba2e-8417054d0ebf-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A truly palatable Elemental Diet is finally here.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--21281917403413__439f4d46-2b19-4716-ba2e-8417054d0ebf-heading-1",
+        "template--21281917403413__439f4d46-2b19-4716-ba2e-8417054d0ebf-text-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "6cece029-25df-4b48-b6e8-6612269c1f18",
+    "5d470873-b3c1-4e1d-9f0b-e524d8b90046",
+    "main",
+    "6a7398b6-5edf-4d5b-8067-0411083da167",
+    "26987273-75a3-4980-83e9-a997ee22ce28",
+    "0dcaa6f7-0ac9-4a54-b98b-a9712dde76d3",
+    "439f4d46-2b19-4716-ba2e-8417054d0ebf"
+  ]
+}

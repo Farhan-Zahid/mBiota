@@ -1,0 +1,299 @@
+{
+  "sections": {
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Health Care Professionals",
+            "button_link": "shopify:\/\/pages\/healthcare-professionals",
+            "button_new": true,
+            "button_id": "rich_text_trigger",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1"
+      ],
+      "settings": {
+        "desktop_content_position": "right",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "43fbdf17-7d13-4742-a0d3-db4bbe017bd7": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Meet Manuela",
+            "heading_tag": "h1",
+            "heading_color": "heading_color_white",
+            "heading_size": "h0"
+          }
+        },
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Plagued with IBS-C symptoms from the time she was a small child, and later diagnosed formally with IMO (sometimes known as methane-dominant SIBO), Manuela tried multiple rounds of other therapies without any significant results. Read about her experience with mBIOTA Elemental™ in her own words.<\/p>",
+            "rich_content_area": "",
+            "text_style": "subtitle"
+          }
+        },
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "",
+            "button_link": "#",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-heading-1",
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-text-1",
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-button-1"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "custom_full_width",
+        "image": "shopify:\/\/shop_images\/manuela.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-ec4720c1-fbbd-4ecc-baa4-7b9a1dae5fc1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "multicolumn_UHaVbf": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_FtJqkV": {
+          "type": "column",
+          "settings": {
+            "title": "Can you share a bit about your journey with your GI condition before discovering mBIOTA Elemental™?  ",
+            "text": "<p>I have had constipation and what doctors called IBS-C since I was a little girl. Three years ago, my symptoms got worse. I experienced more constipation, bloating, gas, burping, acid reflux, and pain. Finally, a doctor prescribed me a breath test and I discovered I had IMO. I did four rounds of antibiotics, Rifaximin and Metronidazole. I also had two rounds of herbals including berberine, Antrantil, oregano capsules, and garlic extract capsules. The symptoms always returned, and the IMO was not eradicated and I relapsed soon after.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_cidkrU": {
+          "type": "column",
+          "settings": {
+            "title": "How did mBIOTA Elemental™ impact your symptoms and overall quality of life?  ",
+            "text": "<p>After finishing the elemental diet, I received the results from the breath test, and the methane numbers dropped dramatically. I am not constipated anymore. I am not gassy; I am not burping and don't have acid reflux anymore. My mood has also improved. I am not anxious, and I don't have depressive symptoms anymore. I wish this diet had existed three years ago when I was taking countless pills. Thank you for developing this elemental diet. One of the difficult things about IMO and SIBO is that most people don't understand or don't actually believe you. So thank you so much for working for us patients who are suffering from this awful condition.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_NfVhpR": {
+          "type": "column",
+          "settings": {
+            "title": "What were your initial thoughts or hesitations about starting an elemental diet, and how were they addressed?",
+            "text": "<p>At first I doubted taking the elemental diet because I was already underweight and was afraid I would lose even more weight. I only lost 3 kilograms, and I do believe that you could maintain your weight if you drink all 6 packets a day. Instead of 14 days on the diet, I did 19 days with the remaining shakes. I am already gaining weight as I slowly introduce food. I'm following the Low Fermentation Eating diet and my results have maintained so far! <\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_BpDeJU": {
+          "type": "column",
+          "settings": {
+            "title": "Can you describe your daily routine while using mBIOTA Elemental™, and any tips you have for new users? ",
+            "text": "<p>The best way to drink the six shakes daily is to have a schedule. Spend at least forty minutes drinking one shake. Drinking them slowly made me feel less dizzy and sleepy afterward. Then, drink another shake every two or one and a half hours. I had a headache at first, but only for the first two days. You should rinse your mouth after each shake and brush your teeth after two shakes. I used the shaker that comes with the diet, and it worked great. It also kept the shake cold for the time I was drinking it. I also recommend drinking the shakes cold and sipping on water simultaneously. Always rinse or wash your shaker after each shake. You don't want the residues from the previous shake onto the new one. I bought both the orange and the original flavors. I liked both, but my favorite was the orange one. I drank a different one every time. Try to rest at home and stay away from restaurants and supermarkets.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_n9XJEy": {
+          "type": "column",
+          "settings": {
+            "title": "What would you say to someone considering mBIOTA Elemental™ for their GI issues?  ",
+            "text": "<p>The elemental diet would be my first option, treating IMO or SIBO. It has been three years of trial and error. I took many rounds of antibiotics without success. I felt relieved from GI symptoms with the antibiotics only briefly. However, my mood and anxiety were always worse after finishing each round of antibiotics.  I wish I had the elemental diet sooner. The elemental diet significantly improved my GI symptoms, mood, and mental fog. <strong>I am not going to lie, the diet was definitely hard, but I think it is worth the effort and the money because I feel so much better now. <\/strong>I would choose mBIOTA Eelemental diet again over any other brand because of the results I got from it and because I did not develop any thrush, which I feel is a risk with any other elemental diet on the market.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_FtJqkV",
+        "column_cidkrU",
+        "column_NfVhpR",
+        "column_BpDeJU",
+        "column_n9XJEy"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "Manuela's Battle with Intestinal Methanogen Overgrowth (IMO)",
+        "disclaimer_text": "Testimonials are provided by real patients. The opinions reflect our patients' personal experiences and outcomes with mBIOTA Elemental™ but are not intended to represent or guarantee the same or similar results. Individual results may vary.",
+        "desktop_multicolumn": "custom_no_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "shopify:\/\/pages\/reviews-and-testimonials",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "multicolumn_wbdpW6": {
+      "type": "multicolumn",
+      "settings": {
+        "color_hex": "",
+        "title": "",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "Read More Testimonials",
+        "button_link": "shopify:\/\/pages\/reviews-and-testimonials",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 4,
+        "padding_bottom": 36,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "20bee824-9b21-4b36-bc51-6fd784dccaee": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Ready for your own success story?",
+        "custom_mbe_template": "custom_mbe_yes",
+        "heading_size": "h1",
+        "description": "<p>Available in Original or Orange flavor, mBIOTA Elemental™ Diet powder is a fully elemental diet and medical food. Our game-changing feature: superior taste.<\/p>",
+        "show_description": false,
+        "description_style": "body",
+        "collection_shop_btn": "Order Now",
+        "collection_shop_btn_url": "shopify:\/\/products\/elemental-diet",
+        "collection": "",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "03ec9728-b8dc-4e34-b920-cd9d22eb86bd": {
+      "type": "newsletter",
+      "blocks": {
+        "template--21199106769173__03ec9728-b8dc-4e34-b920-cd9d22eb86bd-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Stay in <strong>touch<\/strong>",
+            "heading_size": "h0"
+          }
+        },
+        "template--21199106769173__03ec9728-b8dc-4e34-b920-cd9d22eb86bd-email_form-1": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--21199106769173__03ec9728-b8dc-4e34-b920-cd9d22eb86bd-heading-1",
+        "template--21199106769173__03ec9728-b8dc-4e34-b920-cd9d22eb86bd-email_form-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-04503f3c-0db9-4f6d-879a-a1dd3e99ba82",
+        "height": "adapt",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_left": 0,
+        "padding_right": 0
+      }
+    },
+    "3fadee93-be1b-4f88-92d6-37d762c50d6b": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Better Taste. Better Results.",
+            "heading_size": "h1"
+          }
+        },
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A truly palatable Elemental Diet is finally here.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-heading-1",
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-text-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f",
+    "43fbdf17-7d13-4742-a0d3-db4bbe017bd7",
+    "main",
+    "multicolumn_UHaVbf",
+    "multicolumn_wbdpW6",
+    "20bee824-9b21-4b36-bc51-6fd784dccaee",
+    "03ec9728-b8dc-4e34-b920-cd9d22eb86bd",
+    "3fadee93-be1b-4f88-92d6-37d762c50d6b"
+  ]
+}

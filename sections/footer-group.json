@@ -1,0 +1,64 @@
+{
+  "type": "footer",
+  "sections": {
+    "1721937977564a75db": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "bf168290-4c84-4f30-8861-bc08026c40fc": {
+          "type": "link_list",
+          "settings": {
+            "heading": "",
+            "menu": "footer-policies"
+          }
+        },
+        "link_list_kRKPUH": {
+          "type": "link_list",
+          "settings": {
+            "heading": "",
+            "menu": "footer"
+          }
+        },
+        "link_list_HThprE": {
+          "type": "link_list",
+          "settings": {
+            "heading": "",
+            "menu": "footer-programs"
+          }
+        }
+      },
+      "block_order": [
+        "bf168290-4c84-4f30-8861-bc08026c40fc",
+        "link_list_kRKPUH",
+        "link_list_HThprE"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "newsletter_enable": true,
+        "newsletter_heading": "Subscribe for mBIOTA updates",
+        "footer_content_text": "<p>Our website services and content are for informational purposes only.<br>mBIOTA Labs does not provide medical advice, diagnosis, or treatment. mBIOTA Elemental<sup>TM<\/sup> is a medical food intended for use under medical supervision.<\/p>",
+        "footer_privacy_policy": "<a href=\"\/policies\/privacy-policy\" title=\"Privacy Policy\">Privacy Policy<\/a>",
+        "footer_terms_use": "<a href=\"\/policies\/terms-of-service\" title=\"Terms of Service\">Terms of Use<\/a>",
+        "enable_follow_on_shop": false,
+        "show_social": true,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "payment_enable": true,
+        "show_policy": false,
+        "margin_top": 0,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    }
+  },
+  "name": "t:sections.footer.name",
+  "order": [
+    "1721937977564a75db",
+    "footer"
+  ]
+}

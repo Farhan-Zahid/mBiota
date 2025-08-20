@@ -1,0 +1,484 @@
+{
+  "sections": {
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Health Care Professionals",
+            "button_link": "shopify:\/\/pages\/healthcare-professionals",
+            "button_new": true,
+            "button_id": "rich_text_trigger",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f-button-1"
+      ],
+      "settings": {
+        "desktop_content_position": "right",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "43fbdf17-7d13-4742-a0d3-db4bbe017bd7": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Returning to Food",
+            "heading_tag": "h1",
+            "heading_color": "heading_color_white",
+            "heading_size": "h0"
+          }
+        },
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Returning back to food after completing an elemental diet can feel intimidating. You’ve made it so far – we understand you don’t want to sabotage all the hard work you just did to finally feel better. We are here to help you.<\/p>",
+            "rich_content_area": "",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-heading-1",
+        "template--21199106769173__43fbdf17-7d13-4742-a0d3-db4bbe017bd7-text-1"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "no_custom_class",
+        "image": "shopify:\/\/shop_images\/food-transition-mbiota_1.png",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "inverse",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 12,
+        "padding_bottom": 12
+      }
+    },
+    "multicolumn_UNyP9G": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_aJxBVV": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>We've compiled a list of helpful tips on how to return to solid foods mindfully, and in a way that should help you sustain balance of your gut microbiome and work to reduce the chances of a future flare-up. Below, you'll also have the opportunity to download our full seven-day food transition guide, meal plans, and bonus recipes.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_jiEzBR": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>For even more detailed information and food specific guidance, we recommend visiting our sister company <a href=\"https:\/\/goodlfe.com\/pages\/food-transition-plan-from-elemental-diet\" target=\"_blank\">Good LFE<\/a>. Or for the most individualized approach, work with a registered GI dietician to make a plan best tailored to your specific nutritional needs. <\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_aJxBVV",
+        "column_jiEzBR"
+      ],
+      "custom_css": [],
+      "settings": {
+        "color_hex": "",
+        "title": "Reintroducing Foods After an Elemental Diet",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_no_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "multicolumn_y7BRt4": {
+      "type": "multicolumn",
+      "settings": {
+        "color_hex": "",
+        "title": "",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "Get your 7-day food transition guide",
+        "button_link": "https:\/\/mbiota.com\/pages\/transitioning-from-an-elemental-diet-back-to-food#sign-up",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 16,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "multicolumn_BKjHPz": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_CNrzrr": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Check in with your doctor: <\/strong>",
+            "text": "<p>Depending on your condition, they may advise for follow-up tests, such as a breath test, to check your GI function. Depending on the results, some patients may require more time on the elemental diet after the initial course. This is also a great time to speak with your doctor about any recommended follow up protocols or additional therapies to help sustain remission. <\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_eCHFNf": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Skip the blender:<\/strong>",
+            "text": "<p>You do not need to start with just broth, or puree any of your first meals. It’s best to reintroduce solid foods right away to “wake up” the gut after its rest and recovery. We suggest starting with a small group of low-fat, low-fiber foods in their simplest forms. <\/p><p>On the first few days, start with light easy-to-digest food such as eggs, sourdough toast or French baguettes, turkey or tuna sandwiches, lean poultry, fish, pork, rice (white, jasmine or sushi), potatoes, pasta, and noodles.<\/p>",
+            "link_label": "",
+            "link": "https:\/\/goodlfe.com\/pages\/food-transition-plan-from-elemental-diet"
+          }
+        },
+        "column_dQm9GC": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Meal spacing:<\/strong>",
+            "text": "<p>Space meals at least four hours apart to give your digestive system enough time to finish processing each meal. Every few hours, the GI tract experiences contractions, known as “cleansing waves,” in order to clear out undigested food and bacteria. Snacking interferes with this natural cleaning cycle and should be avoided.  <\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_qbAAyA": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Start with small portions:<\/strong>",
+            "text": "<p>During a liquid diet, your stomach may shrink in size.<strong> <\/strong>Start with small portions and gradually increase them as you observe how your body responds.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_CMdpHx": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Stay hydrated:<\/strong>",
+            "text": "<p>Adequate hydration is essential for digestive health. Drink plenty of water to support your body’s digestive processes. <\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_68M9W6": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Chew food slowly:<\/strong>",
+            "text": "<p>Chewing stimulates your body’s digestive enzymes and secretions, and the more you chew, the more you tell your brain to switch the gut on and process your food.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Q7YGFH": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Partial elemental transition:<\/strong>",
+            "text": "<p>Smaller portions, combined with spacing meals hours apart, can leave people feeling hungry. You may want to consider using <a href=\"https:\/\/mbiota.com\/pages\/shop-all-plans\" target=\"_blank\" title=\"https:\/\/mbiota.com\/pages\/shop-all-plans\">mBIOTA Elemental™ shakes<\/a> as supplemental nutrition to keep your calorie count and energy level up during the first few days of transitioning back to solid food. <\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_3pUeBr": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Hold off on trigger foods:<\/strong>",
+            "text": "<p>Wait at least <strong>one week<\/strong> to reintroduce any foods that would previously trigger your symptoms. Introduce these gradually and one at a time, monitoring for any side effects. If you experience any side effects from a particular trigger food, remove it from your diet for a week and then try it again once more. If you still experience side effects, continue to abstain from that particular ingredient. If you have a known food allergy, do not reintroduce that food without consulting your doctor. <\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_F7BxFQ": {
+          "type": "column",
+          "settings": {
+            "title": "<strong>Keep a food journal:<\/strong>",
+            "text": "<p>Track what you eat and how you feel afterward to help you identify foods that should be avoided, or introduced more gradually.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_CNrzrr",
+        "column_eCHFNf",
+        "column_dQm9GC",
+        "column_qbAAyA",
+        "column_CMdpHx",
+        "column_68M9W6",
+        "column_Q7YGFH",
+        "column_3pUeBr",
+        "column_F7BxFQ"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "General Tips",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_no_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "https:\/\/mbiota.com\/pages\/transitioning-from-an-elemental-diet-back-to-food#embed-form",
+        "color_scheme": "scheme-b98e4096-a52a-4bfe-9bc3-eb2d92b3ba79",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "multicolumn_xrnfJr": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_hFBzdy": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>The gut microbiome can be as personal as a fingerprint, and experiences returning to solid foods will vary. Some people might notice larger and softer stools during the transition, while others don’t. Some people will feel full quickly during meals, while others will not. It’s also common to experience some temporary bloating. It can take up to two weeks for a GI system to fully adjust to eating food again, so be patient with your body during this time.<\/p><p>However, if you experience any ongoing discomfort or worsening symptoms, seek advice from a health care professional to rule out underlying issues or consider dietary modifications.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_7CWbFD": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_hFBzdy",
+        "column_7CWbFD"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "<strong>Remember, everyone is different...<\/strong>",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_no_multicolumn",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "custom_liquid_BQYVNh": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section id=\"sign-up\">",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_HWPPGH": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_gpqtag": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>To ease your transition back from an elemental diet, we’ve created a set of general guidelines for returning to solid foods, including when to reintroduce specific food types, a detailed meal plan for your first seven days, and bonus recipes developed by a registered dietician.<\/p><p><\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_YkALY6": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>Developed in partnership with GI dietitian, <a href=\"https:\/\/www.rbrdbalancednutrition.com\/\" target=\"_blank\" title=\"https:\/\/www.rbrdbalancednutrition.com\/\">Robin Berlin, RDN<\/a>, this guide follows the principles of the Low Fermentation Eating (LFE) diet. As always, check with your health care provider before starting any new diet protocol to make sure it suits your individual needs and diagnosis.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_gpqtag",
+        "column_YkALY6"
+      ],
+      "custom_css": [],
+      "settings": {
+        "color_hex": "",
+        "title": "Download Our Guide for Returning to Solid Foods",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_no_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "custom_liquid_F89mFJ": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"klaviyo-form-WgQxtm\"><\/div>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_Htf3HX": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_RKTBrH": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p>After your body has adjusted to eating solid foods again, we recommend sticking with a Low Fermentation Eating (LFE) diet for the best chance at sustained remission. <\/p><p>Developed by Dr. Mark Pimentel and Dr. Ali Rezaie, the LFE diet is a less-restrictive, nutritionally sustainable eating plan designed for anyone diagnosed with SIBO, IBS, or who struggles with a sensitive gut. Learn more about the LFE diet at <a href=\"https:\/\/goodlfe.com\/\" target=\"_blank\" title=\"https:\/\/goodlfe.com\/\">GoodLFE.com<\/a><\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_P8RHyK": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_RKTBrH",
+        "column_P8RHyK"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "About Low Fermentation Eating (LFE)",
+        "disclaimer_text": "As elemental diets become more widely utilized and new research emerges, we may update this transition plan from time to time. This page will always reflect the most recent guidance.",
+        "desktop_multicolumn": "custom_no_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 52,
+        "padding_bottom": 36,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "3fadee93-be1b-4f88-92d6-37d762c50d6b": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Better Taste. Better Results.",
+            "heading_size": "h1"
+          }
+        },
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A truly palatable Elemental Diet is finally here.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-heading-1",
+        "template--21199106769173__3fadee93-be1b-4f88-92d6-37d762c50d6b-text-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "95fd5bdd-ddc3-4cbb-a5ec-23780654ea6f",
+    "43fbdf17-7d13-4742-a0d3-db4bbe017bd7",
+    "main",
+    "multicolumn_UNyP9G",
+    "multicolumn_y7BRt4",
+    "multicolumn_BKjHPz",
+    "multicolumn_xrnfJr",
+    "custom_liquid_BQYVNh",
+    "multicolumn_HWPPGH",
+    "custom_liquid_F89mFJ",
+    "multicolumn_Htf3HX",
+    "3fadee93-be1b-4f88-92d6-37d762c50d6b"
+  ]
+}

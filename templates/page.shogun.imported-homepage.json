@@ -1,0 +1,365 @@
+{
+  "sections": {
+    "908db24a-d6eb-41c0-998f-da362e0a260d": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106670869__908db24a-d6eb-41c0-998f-da362e0a260d-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Health Care Professionals",
+            "button_link": "shopify:\/\/pages\/healthcare-professionals",
+            "button_new": true,
+            "button_id": "rich_text_trigger",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106670869__908db24a-d6eb-41c0-998f-da362e0a260d-button-1"
+      ],
+      "settings": {
+        "desktop_content_position": "right",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "right",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Clinically proven GI relief in as little as two weeks.*",
+            "heading_size": "h2"
+          }
+        },
+        "aa3c944a-9816-41bf-8bcb-fa869c48bdbd": {
+          "type": "text",
+          "settings": {
+            "text": "The elemental diet<strong> <\/strong><a href=\"\/pages\/mbiota-clinical-trial-results\" title=\"Clinical Evidence of Elemental Diets for GI Disorders\"><strong>clinically proven<\/strong><\/a><strong> <\/strong>to taste better and work better to restore GI function*",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Discover the Difference",
+            "button_link_1": "shopify:\/\/pages\/shop-all-plans",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "aa3c944a-9816-41bf-8bcb-fa869c48bdbd",
+        "button"
+      ],
+      "settings": {
+        "desktop_heading": "custom_heading",
+        "image": "shopify:\/\/shop_images\/mBIOTA_12565.sRGB.TEAL.Web.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/mBIOTA_12565.sRGB.TEAL.Web.jpg",
+        "image_overlay_opacity": 40,
+        "image_height": "large",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "inverse",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "ac11af6f-d2a0-4a55-8c12-59aa5f555e07": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>A truly palatable<\/strong> Elemental Diet is finally here",
+            "heading_tag": "h2",
+            "heading_color": "heading_color_grey",
+            "heading_size": "h1"
+          }
+        },
+        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Developed in partnership with leading gastroenterologists and innovative food scientists, the mBIOTA Elemental™ Diet delivers essential nutrients, vitamins, and minerals, all with great taste. <\/p>",
+            "rich_content_area": "<br>",
+            "text_style": "body"
+          }
+        },
+        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn More",
+            "button_link": "shopify:\/\/pages\/elemental-diet",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-heading-1",
+        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-text-1",
+        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-button-1"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "no_custom_class",
+        "image": "shopify:\/\/shop_images\/woman-with-mbiota-elemental-diet-powder_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "slideshow_dmiyhT": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_3BnpUT": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/4.png",
+            "link2": "shopify:\/\/blogs\/mbiota-news-and-research",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify:\/\/collections\/all",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_KW3nzm": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/3.png",
+            "link2": "shopify:\/\/blogs\/mbiota-news-and-research",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify:\/\/collections\/all",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_nDzneJ": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/5.png",
+            "link2": "shopify:\/\/blogs\/mbiota-news-and-research",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify:\/\/collections\/all",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_3BnpUT",
+        "slide_KW3nzm",
+        "slide_nDzneJ"
+      ],
+      "disabled": true,
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "dots",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": ""
+      }
+    },
+    "3758a38f-566f-4603-a77c-15e9080aaa9b": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Clip_path_group.svg",
+            "title": "<a href=\"\/pages\/elemental-diets-for-irritable-bowel-syndrome-ibs\" title=\"Elemental Diets for Irritable Bowel Syndrome (IBS)\">IBS<\/a>",
+            "text": "<p>Elemental Diets contain only the simplest ingredients, allowing the gut to rest and recuperate.<\/p>",
+            "link_label": "",
+            "link": "shopify:\/\/pages\/elemental-diets-for-irritable-bowel-syndrome-ibs"
+          }
+        },
+        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Nutrition_Icon_31ba1b99-661b-4f82-a1bd-04b132c69e4e.svg",
+            "title": "<a href=\"\/pages\/elemental-diets-for-sibo-imo\" title=\"Elemental Diets for SIBO & IMO\">SIBO<\/a>",
+            "text": "<p>In a clinical study, 83% of patients had a normalized breath test after 2 weeks.¹<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Ingredients_Icon_abbbd91e-3675-402d-a309-945e1cd23bdb.svg",
+            "title": "CROHN'S DISEASE",
+            "text": "<p>In a study, clinical remission was achieved in 71% of patients.<strong>²<\/strong><\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "727881ac-f9c9-4b9d-8ce3-81361565afb9": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Antibotics_Icon_debba1a8-cceb-4173-9ee2-3dbacd274bda.svg",
+            "title": "Better Than Antibiotics",
+            "text": "<p>Clinically proven to be faster, far less expensive, and more effective than antibiotics.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-1",
+        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-2",
+        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-3",
+        "727881ac-f9c9-4b9d-8ce3-81361565afb9"
+      ],
+      "settings": {
+        "color_hex": "",
+        "title": "<strong>Improved gut function<\/strong> in as little as two weeks",
+        "disclaimer_text": "References: 1. Rezaie, A., Chang, B. W., de Freitas Germano, J., Leite, G., Mathur, R., Houser, K., Hosseini, A., Brimberry, D., Rashid, M., Mehravar, S., Villanueva-Millan, M. J., Sanchez, M., Weitsman, S., Fajardo, C. M., Rivera, I. G., Joo, L., Chan, Y., Barlow, G. M., & Pimentel, M.  Effect, tolerability, and safety of exclusive palatable elemental diet in patients with intestinal microbial overgrowth. Clinical Gastroenterology and Hepatology. (2025). https:\/\/doi.org\/10.1016\/j.cgh.2025.03.002 2. Yamamoto, T., Nakahigashi, M., Umegae, S., Kitagawa, T. and Matsumoto, K. (2005) Impact of elemental diet on mucosal inflammation in patients with active Crohn's disease: Cytokine production and endoscopic and histological findings. Inflamm Bowel Dis, 11: 580-588",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "Learn More",
+        "button_link": "shopify:\/\/pages\/mbiota-clinical-trial-results",
+        "color_scheme": "inverse",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 96,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Two Flavor Options",
+        "custom_mbe_template": "custom_mbe_yes",
+        "heading_size": "h2",
+        "description": "<p>Available in Original or Orange flavor, mBIOTA Elemental™ Diet powder is a fully elemental diet and medical food. Our game-changing feature: superior taste.<\/p>",
+        "show_description": false,
+        "description_style": "body",
+        "collection_shop_btn": "Order Now",
+        "collection_shop_btn_url": "shopify:\/\/pages\/shop-all-plans",
+        "collection": "",
+        "products_to_show": 2,
+        "columns_desktop": 2,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 92
+      }
+    },
+    "b604952e-7938-4ca7-b80b-adb10e98d3fe": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21199106670869__b604952e-7938-4ca7-b80b-adb10e98d3fe-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Better Taste. Better Results.",
+            "heading_size": "h2"
+          }
+        },
+        "template--21199106670869__b604952e-7938-4ca7-b80b-adb10e98d3fe-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A truly palatable Elemental Diet is finally here.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--21199106670869__b604952e-7938-4ca7-b80b-adb10e98d3fe-heading-1",
+        "template--21199106670869__b604952e-7938-4ca7-b80b-adb10e98d3fe-text-1"
+      ],
+      "settings": {
+        "desktop_content_position": "right",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "right",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "1713903798f7a0fc2f": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "908db24a-d6eb-41c0-998f-da362e0a260d",
+    "image_banner",
+    "ac11af6f-d2a0-4a55-8c12-59aa5f555e07",
+    "slideshow_dmiyhT",
+    "3758a38f-566f-4603-a77c-15e9080aaa9b",
+    "featured_collection",
+    "b604952e-7938-4ca7-b80b-adb10e98d3fe",
+    "1713903798f7a0fc2f"
+  ]
+}

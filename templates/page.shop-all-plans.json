@@ -1,0 +1,510 @@
+{
+  "sections": {
+    "6cece029-25df-4b48-b6e8-6612269c1f18": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21281917403413__6cece029-25df-4b48-b6e8-6612269c1f18-button-1": {
+          "type": "button",
+          "settings": {
+            "button_label": "Health Care Professionals",
+            "button_link": "shopify:\/\/pages\/healthcare-professionals",
+            "button_new": true,
+            "button_id": "rich_text_trigger",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--21281917403413__6cece029-25df-4b48-b6e8-6612269c1f18-button-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "custom_liquid_mmAtJn": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_EVwk8G": {
+      "type": "multicolumn",
+      "settings": {
+        "color_hex": "",
+        "title": "mBIOTA Elemental™ Diet is a <strong>clinically proven, medical-grade<\/strong> <strong>solution for GI dysfunction.<\/strong>",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "multicolumn_TLUAi4": {
+      "type": "multicolumn",
+      "settings": {
+        "color_hex": "",
+        "title": "Available in two highly palatable flavors. Scroll below to find the plan right for you.",
+        "disclaimer_text": "",
+        "desktop_multicolumn": "custom_no_multicolumn",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "padding_left": 36,
+        "padding_right": 36
+      }
+    },
+    "image_with_text_TMFNgF": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_xX8JUE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Elemental Diet                                                   <strong>2 Week Protocol<\/strong>",
+            "heading_tag": "h2",
+            "heading_color": "heading_color_grey",
+            "heading_size": "h1"
+          }
+        },
+        "text_8NPKFa": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>The 2-Week Protocol was used successfully in a clinical trial <\/strong>at Cedars-Sinai for SIBO and IMO patients. Designed to effectively manage chronic GI conditions, this plan is traditionally used as sole-source nutrition. 84 single servings.<\/p><p>Available in Original, Orange, and Mixed Flavor options.<\/p>",
+            "rich_content_area": "<strong>$750.00 USD<\/strong>",
+            "text_style": "body"
+          }
+        },
+        "button_pKjmwj": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/products\/elemental-diet",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_xX8JUE",
+        "text_8NPKFa",
+        "button_pKjmwj"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "no_custom_class",
+        "image": "shopify:\/\/shop_images\/All_Products_Page.png",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "accent-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_LN8aKd": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_WMhikT": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_bhEPwF": {
+          "type": "heading",
+          "settings": {
+            "heading": "Elemental Diet <strong>1 Week Extension<\/strong>",
+            "heading_tag": "h2",
+            "heading_color": "heading_color_grey",
+            "heading_size": "h1"
+          }
+        },
+        "text_4XqhW3": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>The 1-Week Extension Plan<\/strong> is designed to provide added flexibility.  While <strong>not intended as a stand-alone clinical protocol<\/strong>, it can be used to extend the <strong>2-Week Protocol<\/strong> for those needing a longer plan, serve as supplemental nutrition to support digestive rest, or help manage acute symptoms or flares. 42 single servings.<\/p><p>Available in Original or Orange flavor options.<\/p>",
+            "rich_content_area": "<strong>$375.00 USD<\/strong>",
+            "text_style": "body"
+          }
+        },
+        "button_QypbJh": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/products\/elemental-diet-1-week-plan",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_bhEPwF",
+        "text_4XqhW3",
+        "button_QypbJh"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "no_custom_class",
+        "image": "shopify:\/\/shop_images\/4_day_option.png",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "accent-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "featured_product_iL6KT4": {
+      "type": "featured-product",
+      "blocks": {
+        "custom_liquid_3eeBHH": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<h1>Elemental Diet <\/br> 4 Day Plan<\/h1>"
+          }
+        },
+        "price_YizfwG": {
+          "type": "price",
+          "settings": {}
+        },
+        "text_VgnwwD": {
+          "type": "text",
+          "settings": {
+            "text": "Available in Original, Orange, and Mixed Flavor options.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "custom_liquid_3eeBHH",
+        "price_YizfwG",
+        "text_VgnwwD"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "product": "nutritional-maintenance-elemental-diet-plan",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "none",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_KzVLfR": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_pQnT3T": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_qVbiQT": {
+          "type": "heading",
+          "settings": {
+            "heading": "Elemental Diet <strong>Maintenance Plan<\/strong>",
+            "heading_tag": "h2",
+            "heading_color": "heading_color_grey",
+            "heading_size": "h1"
+          }
+        },
+        "text_Ypxee8": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Maintenance Plan is designed to be used as supplemental nutrition for maintenance of remission, flare management or ongoing dietary support. 24 single servings.<\/p><p>Available in Original, Orange, and Mixed Flavor options.<\/p>",
+            "rich_content_area": "<strong>$250.00 USD<\/strong>",
+            "text_style": "body"
+          }
+        },
+        "button_rtd8eA": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/products\/nutritional-maintenance-elemental-diet-plan",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_qVbiQT",
+        "text_Ypxee8",
+        "button_rtd8eA"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "custom_full_width",
+        "image": "shopify:\/\/shop_images\/2_week_option_235e1d32-3c21-4ab9-ba81-b3dfacef0c71.png",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "accent-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "featured_product_AzH6aU": {
+      "type": "featured-product",
+      "blocks": {
+        "custom_liquid_qpiXrr": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<h1>Elemental Diet <\/br> 1 Week Plan<\/h1>"
+          }
+        },
+        "price_tRKaUY": {
+          "type": "price",
+          "settings": {}
+        },
+        "text_ALGPKU": {
+          "type": "text",
+          "settings": {
+            "text": "Available in Original or Orange.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "custom_liquid_qpiXrr",
+        "price_tRKaUY",
+        "text_ALGPKU"
+      ],
+      "disabled": true,
+      "settings": {
+        "product": "elemental-diet-1-week-plan",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "none",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_product_xj7Ri6": {
+      "type": "featured-product",
+      "blocks": {
+        "custom_liquid_X8EU7c": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<h1>Elemental Diet <\/br> 2 Week Plan<\/h1>"
+          }
+        },
+        "price_GjyV6Q": {
+          "type": "price",
+          "settings": {}
+        },
+        "text_HiAMFe": {
+          "type": "text",
+          "settings": {
+            "text": "Available in Original, Orange, or Mixed Flavor options.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "custom_liquid_X8EU7c",
+        "price_GjyV6Q",
+        "text_HiAMFe"
+      ],
+      "disabled": true,
+      "settings": {
+        "product": "elemental-diet",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "none",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "171926497543c62611": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_featured_carousel_B6KQPM": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/featured_carousel\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "maxwidth": 1080
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_featured_carousel_B6KQPM"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_with_text_VF4NVU": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Ttica8": {
+          "type": "heading",
+          "settings": {
+            "heading": "About mBIOTA <strong>Elemental™ Diet<\/strong>",
+            "heading_tag": "h2",
+            "heading_color": "heading_color_grey",
+            "heading_size": "h1"
+          }
+        },
+        "text_b9JAEt": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "rich_content_area": "<p><strong>mBIOTA Elemental™ diet is a clinically proven medical food designed for the dietary management of GI dysfunction.<\/strong><\/p>\n<p> All ingredients are in their simplest \"elemental\" form to aid digestion and our easily drinkable flavors reduce the chance of diet fatigue.<\/p>\n\n<ul>\n<li>Our unique elemental diet powder contains 100% free-form amino acids that deliver essential nutrients, vitamins and minerals in a readily absorbable formula<\/li>\n<li>Single serving 300kcal sachets make it easy to grab-and-go without disrupting your life - just mix with 10 oz of water and enjoy your shake anywhere<\/li>\n<li>Designed to support nutritional sustenance under medical supervision<\/li>\n<li>SOY FREE, LACTOSE FREE, GLUTEN FREE, ARTIFICIAL SWEETENER FREE, VEGAN & KOSHER.<\/li>\n<\/ul>\n\n\n\n<p><strong>Nutritional Benefits<\/strong><\/p>\n<p>mBIOTA Elemental™ diet is designed for the dietary management of GI dysfunction, including:<\/p>\n\n<ul>\n<li>Small intestinal bacterial overgrowth (SIBO)<\/li>\n<li>Irritable bowel syndrome (IBS)<\/li>\n<li>Inflammatory bowel disease (IBD), including Crohn’s disease<\/li>\n\n<\/ul>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Ttica8",
+        "text_b9JAEt"
+      ],
+      "settings": {
+        "color_hex": "",
+        "desktop_content_class": "no_custom_class",
+        "image": "shopify:\/\/shop_images\/woman-drinking-mbiota-elemental-diet.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "439f4d46-2b19-4716-ba2e-8417054d0ebf": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21281917403413__439f4d46-2b19-4716-ba2e-8417054d0ebf-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Better Taste. Better Results.",
+            "heading_size": "h1"
+          }
+        },
+        "template--21281917403413__439f4d46-2b19-4716-ba2e-8417054d0ebf-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A truly palatable Elemental Diet is finally here.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--21281917403413__439f4d46-2b19-4716-ba2e-8417054d0ebf-heading-1",
+        "template--21281917403413__439f4d46-2b19-4716-ba2e-8417054d0ebf-text-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "desktop_content_graphic": "no_image",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "6cece029-25df-4b48-b6e8-6612269c1f18",
+    "main",
+    "custom_liquid_mmAtJn",
+    "multicolumn_EVwk8G",
+    "multicolumn_TLUAi4",
+    "image_with_text_TMFNgF",
+    "custom_liquid_LN8aKd",
+    "image_with_text_WMhikT",
+    "featured_product_iL6KT4",
+    "custom_liquid_KzVLfR",
+    "image_with_text_pQnT3T",
+    "featured_product_AzH6aU",
+    "featured_product_xj7Ri6",
+    "171926497543c62611",
+    "image_with_text_VF4NVU",
+    "439f4d46-2b19-4716-ba2e-8417054d0ebf"
+  ]
+}
