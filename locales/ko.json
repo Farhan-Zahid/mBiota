@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Facebook에서 공유",
-        "share_on_twitter": "Twitter에서 트윗 작성",
+        "share_on_twitter": "X에 공유",
         "share_on_pinterest": "Pinterest에 고정하기"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X(Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -121,7 +121,8 @@
         "in_cart_html": "카트 내 <span class=\"quantity-cart\">{{ quantity }}<\/span>개",
         "note": "수량 규칙 보기",
         "min_of": "최소 {{ quantity }}개",
-        "max_of": "최대 {{ quantity }}개"
+        "max_of": "최대 {{ quantity }}개",
+        "in_cart_aria_label": "수량(카트에 {{ quantity }}개)"
       },
       "price": {
         "from_price_html": "{{ price }}에서",
@@ -155,6 +156,7 @@
         "load_video": "갤러리 뷰에서 동영상 {{ index }} 재생",
         "image_available": "이제 갤러리 뷰에서 이미지 {{ index }} 사용 가능"
       },
+      "nested_label": "{{ parent_title }}용 {{ title }}",
       "view_full_details": "전체 세부 정보 보기",
       "shipping_policy_html": "<a href=\"{{ link }}\">배송료<\/a>는 결제 시 계산됩니다.",
       "choose_options": "옵션 선택하기",
@@ -172,13 +174,12 @@
         "title": "수량별 가격 책정",
         "note": "수량별 가격 책정 사용 가능",
         "minimum": "{{ quantity }}+",
-        "price_at_each": "개당 {{ price }}",
-        "price_range": "{{ minimum }} ~ {{ maximum }}"
+        "price_range": "{{ minimum }} ~ {{ maximum }}",
+        "price_at_each_html": "개당 {{ price }}"
       },
       "taxes_included": "세금이 포함된 가격입니다.",
       "duties_included": "관세가 포함된 가격입니다.",
-      "duties_and_taxes_included": "관세 및 세금이 포함된 가격입니다.",
-      "include_taxes": "세금이 포함됩니다."
+      "duties_and_taxes_included": "관세 및 세금이 포함된 가격입니다."
     },
     "modal": {
       "label": "미디어 갤러리"
@@ -304,11 +305,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "관세가 포함된 가격입니다. 결제 시 세금, 할인 및 <a href=\"{{ link }}\">배송료<\/a>가 계산됩니다.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "관세가 포함된 가격입니다. 결제 시 세금, 할인 및 배송료가 계산됩니다.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "결제 시 세금, 할인 및 <a href=\"{{ link }}\">배송료<\/a>가 계산됩니다.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "결제 시 세금, 할인 및 배송료가 계산됩니다.",
-      "taxes_and_shipping_policy_at_checkout_html": "결제 시 세금, 할인 및 <a href=\"{{ link }}\">배송료<\/a> 계산됨",
-      "taxes_included_but_shipping_at_checkout": "세금 포함 및 결제 시 배송료 계산됨",
-      "taxes_included_and_shipping_policy_html": "세금이 포함된 가격입니다. <a href=\"{{ link }}\">배송료<\/a> 및 할인은 결제 시 계산됩니다.",
-      "taxes_and_shipping_at_checkout": "결제 시 세금, 할인 및 배송료 계산됨"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "결제 시 세금, 할인 및 배송료가 계산됩니다."
     },
     "footer": {
       "payment": "결제 방법"

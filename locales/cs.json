@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Sdílet na Facebooku",
-        "share_on_twitter": "Tweetnout na Twitteru",
+        "share_on_twitter": "Sdílení přes X",
         "share_on_pinterest": "Připnout na Pinterestu"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -66,7 +66,7 @@
     "skip_to_text": "Přejít k obsahu",
     "close": "Zavřít",
     "unit_price_separator": "za",
-    "vendor": "Dodavatel:",
+    "vendor": "Vendor:",
     "error": "Chyba",
     "refresh_page": "Po volbě výběru se obnoví celá stránka.",
     "loading": "Načítání...",
@@ -114,7 +114,7 @@
       "share": "Sdílet tento produkt",
       "sold_out": "Vyprodáno",
       "unavailable": "Není k dispozici",
-      "vendor": "Dodavatel",
+      "vendor": "Vendor",
       "video_exit_message": "{{ title }} otevře ve stejném okně video na celé obrazovce.",
       "xr_button": "Zobrazit ve vašem prostoru",
       "xr_button_label": "Zobrazit ve vašem prostoru: Umožňuje načíst položku v okně rozšířené reality",
@@ -129,7 +129,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}<\/span> v košíku",
         "note": "Zobrazit pravidla množství",
         "min_of": "Minimum {{ quantity }}",
-        "max_of": "Maximum {{ quantity }}"
+        "max_of": "Maximum {{ quantity }}",
+        "in_cart_aria_label": "Množství ({{ quantity }} v košíku)"
       },
       "price": {
         "from_price_html": "Od {{ price }}",
@@ -156,6 +157,7 @@
         "load_video": "Přehrát video {{ index }} v zobrazení galerie",
         "image_available": "Obrázek {{ index }} je nyní k dispozici v zobrazení galerie"
       },
+      "nested_label": "{{ title }} pro {{ parent_title }}",
       "view_full_details": "Zobrazit veškeré podrobnosti",
       "shipping_policy_html": "<a href=\"{{ link }}\">Poštovné<\/a> se vypočítá na pokladně.",
       "choose_options": "Výběr možností",
@@ -173,14 +175,13 @@
         "title": "Ceny s objemovou slevou",
         "note": "Ceny s objemovou slevou k dispozici",
         "minimum": "{{ quantity }} a více",
-        "price_at_each": "{{ price }} \/ ks",
-        "price_range": "{{ minimum }}–{{ maximum }}"
+        "price_range": "{{ minimum }}–{{ maximum }}",
+        "price_at_each_html": "{{ price }} \/ ks"
       },
       "product_variants": "Varianty produktu",
       "taxes_included": "Včetně daní.",
       "duties_included": "Včetně cla.",
-      "duties_and_taxes_included": "Včetně cla a daní.",
-      "include_taxes": "Včetně daní."
+      "duties_and_taxes_included": "Včetně cla a daní."
     },
     "modal": {
       "label": "Galerie multimédií"
@@ -324,11 +325,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "Včetně cla. Daně, slevy a <a href=\"{{ link }}\">poštovné<\/a> se vypočítají na pokladně.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Včetně cla. Daně, slevy a poštovné se vypočítají na pokladně.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Daně, slevy a <a href=\"{{ link }}\">poštovné<\/a> se vypočítají na pokladně.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "Daně, slevy a poštovné se vypočítají na pokladně.",
-      "taxes_and_shipping_policy_at_checkout_html": "Daně, slevy a <a href=\"{{ link }}\">poštovné<\/a> se vypočítají na pokladně.",
-      "taxes_included_but_shipping_at_checkout": "Příslušná daň, poštovné a slevy se vypočítají na pokladně.",
-      "taxes_included_and_shipping_policy_html": "Včetně daní. <a href=\"{{ link }}\">Poštovné<\/a> a slevy se vypočítají na pokladně.",
-      "taxes_and_shipping_at_checkout": "Daně, slevy a poštovné se vypočítají na pokladně."
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "Daně, slevy a poštovné se vypočítají na pokladně."
     },
     "footer": {
       "payment": "Platební metody"
@@ -528,7 +525,7 @@
       "subtext": "Vaše dárková karta",
       "gift_card_code": "Kód dárkové karty",
       "shop_link": "Navštívit online obchod",
-      "add_to_apple_wallet": "Přidat do Apple Wallet",
+      "add_to_apple_wallet": "Přidat do Apple Peněženky",
       "qr_image_alt": "QR kód: po naskenování můžete uplatnit svou dárkovou kartu",
       "copy_code": "Zkopírovat kód dárkové karty",
       "expired": "Platnost vypršela",

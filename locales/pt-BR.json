@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Compartilhar no Facebook",
-        "share_on_twitter": "Tuitar",
+        "share_on_twitter": "Compartilhar no X",
         "share_on_pinterest": "Incluir como pin no Pinterest"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -121,7 +121,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}<\/span> no carrinho",
         "note": "Ver regras de quantidade",
         "min_of": "Mínimo de {{ quantity }}",
-        "max_of": "Máximo de {{ quantity }}"
+        "max_of": "Máximo de {{ quantity }}",
+        "in_cart_aria_label": "Quantidade ({{ quantity }} no carrinho)"
       },
       "price": {
         "from_price_html": "De {{ price }}",
@@ -155,6 +156,7 @@
         "load_video": "Reproduzir vídeo {{ index }} no visualizador da galeria",
         "image_available": "A imagem {{ index }} está disponível no visualizador da galeria"
       },
+      "nested_label": "{{ title }} para {{ parent_title }}",
       "view_full_details": "Ver informações completas",
       "shipping_policy_html": "<a href=\"{{ link }}\">Frete<\/a> calculado no checkout.",
       "choose_options": "Escolher opções",
@@ -172,14 +174,13 @@
         "title": "Preços por volume",
         "note": "Os preços por volume estão disponíveis",
         "minimum": "Mais de {{ quantity }}",
-        "price_at_each": "{{ price }}\/cada",
-        "price_range": "{{ minimum }} – {{ maximum }}"
+        "price_range": "{{ minimum }} – {{ maximum }}",
+        "price_at_each_html": "{{ price }}\/cada"
       },
       "product_variants": "Variantes do produto",
       "taxes_included": "Tributos incluídos.",
       "duties_included": "Tributos de importação incluídos.",
-      "duties_and_taxes_included": "Tributos de importação e outros tributos incluídos.",
-      "include_taxes": "Tributo incluído."
+      "duties_and_taxes_included": "Tributos de importação e outros tributos incluídos."
     },
     "modal": {
       "label": "Galeria de mídia"
@@ -314,11 +315,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "Tributos de importação incluídos. Tributos, descontos e <a href=\"{{ link }}\">frete<\/a> calculados no checkout.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Tributos de importação incluídos. Tributos, descontos e frete calculados no checkout.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Tributos, descontos e <a href=\"{{ link }}\">frete<\/a> calculados no checkout.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "Tributos, descontos e frete calculados no checkout.",
-      "taxes_and_shipping_policy_at_checkout_html": "Tributos, descontos e <a href=\"{{ link }}\">frete<\/a> calculados no checkout",
-      "taxes_included_but_shipping_at_checkout": "Tributos incluídos e frete e descontos calculados no checkout",
-      "taxes_included_and_shipping_policy_html": "Tributos incluídos. <a href=\"{{ link }}\">Frete<\/a> e descontos calculados no checkout.",
-      "taxes_and_shipping_at_checkout": "Tributos, descontos e frete calculados no checkout"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "Tributos, descontos e frete calculados no checkout."
     },
     "footer": {
       "payment": "Formas de pagamento"

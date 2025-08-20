@@ -69,7 +69,7 @@
 }
 
 /* Needed for gradient continuity with or without animation so that transparent PNG images come up as we would expect */
-.card__inner.color-background-1 {
+.card__inner.color-scheme-1 {
   background: transparent;
 }
 
@@ -160,11 +160,11 @@
   min-width: auto;
 }
 
-. {
+.card__information-volume-pricing-note--button:hover {
   text-decoration: underline;
 }
 
-. {
+.card__information-volume-pricing-note--button + .global-settings-popup.quantity-popover__info {
   transform: initial;
   top: auto;
   bottom: 4rem;
@@ -172,21 +172,21 @@
   width: calc(95% + 2rem);
 }
 
-. {
+.card__information-volume-pricing-note--button + .global-settings-popup.quantity-popover__info span:first-of-type {
   padding-right: 0.3rem;
 }
 
-. {
+.card__information-volume-pricing-note--button-right + .global-settings-popup.quantity-popover__info {
   right: 0;
   left: auto;
 }
 
-. {
+.card__information-volume-pricing-note--button-center + .global-settings-popup.quantity-popover__info {
   left: 50%;
   transform: translate(-50%);
 }
 
-. {
+.card__information-volume-pricing-note--button + .global-settings-popup.quantity-popover__info .quantity__rules {
   text-align: left;
 }
 
@@ -195,11 +195,11 @@
     width: auto;
   }
 
-   {
+  .grid--6-col-desktop .card__content quick-add-bulk .quantity__button {
     width: calc(3rem / var(--font-body-scale));
   }
 
-   {
+  .grid--6-col-desktop .card__information-volume-pricing-note--button + .global-settings-popup.quantity-popover__info {
     left: 50%;
     transform: translate(-50%);
     width: calc(100% + var(--border-width) + 3.5rem);
@@ -214,7 +214,7 @@
 }
 
 @media screen and (max-width: 749px) {
-  __button {
+  .grid--2-col-tablet-down .card__content quick-add-bulk .quantity__button {
     width: calc(3.5rem / var(--font-body-scale));
   }
 
@@ -249,7 +249,7 @@
   }
 }
 
-. {
+.card-information quantity-popover volume-pricing {
   margin-top: 0;
 }
 
@@ -258,7 +258,7 @@
     margin-top: 0;
   }
 
-   {
+  .card-information quantity-popover volume-pricing {
     margin-top: 4.2rem;
   }
 }

@@ -1,75 +1,21 @@
 {
-  "layout": "theme",
   "sections": {
-    "rich_text_bd683cd0-1f50-4612-aa6a-7bf78cf66341": {
-      "type": "rich-text",
-      "settings": {
-        "desktop_content_position": "right",
-        "desktop_content_graphic": "no_image",
-        "content_alignment": "right",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 32,
-        "padding_bottom": 32
-      },
-      "blocks": {
-        "template--21199106670869__908db24a-d6eb-41c0-998f-da362e0a260d-button-1": {
-          "type": "button",
-          "settings": {
-            "button_label": "Health Care Professionals",
-            "button_link": "shopify:\/\/pages\/healthcare-professionals",
-            "button_new": true,
-            "button_id": "rich_text_trigger",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "template--21199106670869__908db24a-d6eb-41c0-998f-da362e0a260d-button-1"
-      ],
-      "custom_css": []
-    },
-    "image_banner_7ffc9b8a-a11a-47ce-b35e-958d22ffed16": {
+    "image_banner": {
       "type": "image-banner",
-      "settings": {
-        "desktop_heading": "custom_heading",
-        "image": "shopify:\/\/shop_images\/mBIOTA_12565.sRGB.TEAL.Web.jpg",
-        "image_mobile": "shopify:\/\/shop_images\/mBIOTA_12565.sRGB.TEAL.Web.jpg",
-        "image_overlay_opacity": 40,
-        "image_height": "large",
-        "desktop_content_position": "middle-center",
-        "show_text_box": false,
-        "desktop_content_alignment": "center",
-        "color_scheme": "inverse",
-        "image_behavior": "none",
-        "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
-      },
       "blocks": {
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Clinically proven GI relief in as little as two weeks.*",
-            "heading_size": "h2"
-          }
-        },
-        "aa3c944a-9816-41bf-8bcb-fa869c48bdbd": {
-          "type": "text",
-          "settings": {
-            "text": "The elemental diet<strong> <\/strong><a href=\"\/pages\/mbiota-clinical-trial-results\" title=\"Clinical Evidence of Elemental Diets for GI Disorders\"><strong>clinically proven<\/strong><\/a><strong> <\/strong>to taste better and work better to restore GI function*",
-            "text_style": "body"
+            "heading": "Browse our latest products",
+            "heading_size": "h0"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Discover the Difference",
-            "button_link_1": "shopify:\/\/pages\/shop-all-plans",
-            "button_style_secondary_1": false,
+            "button_label_1": "Shop all",
+            "button_link_1": "shopify:\/\/collections\/all",
+            "button_style_secondary_1": true,
             "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
@@ -78,303 +24,52 @@
       },
       "block_order": [
         "heading",
-        "aa3c944a-9816-41bf-8bcb-fa869c48bdbd",
         "button"
       ],
-      "custom_css": []
-    },
-    "image_with_text_83524ac1-0521-4f17-b1ce-90e4cdace291": {
-      "type": "image-with-text",
       "settings": {
-        "color_hex": "",
-        "desktop_content_class": "no_custom_class",
-        "image": "shopify:\/\/shop_images\/woman-with-mbiota-elemental-diet-powder_1.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "content_layout": "no-overlap",
-        "section_color_scheme": "",
-        "color_scheme": "",
+        "image_overlay_opacity": 40,
+        "image_height": "large",
+        "desktop_content_position": "bottom-center",
+        "show_text_box": false,
         "image_behavior": "none",
-        "mobile_content_alignment": "left",
-        "padding_top": 0,
-        "padding_bottom": 0
-      },
-      "blocks": {
-        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-heading-1": {
-          "type": "heading",
-          "settings": {
-            "heading": "<strong>A truly palatable<\/strong> Elemental Diet is finally here",
-            "heading_tag": "h2",
-            "heading_color": "heading_color_grey",
-            "heading_size": "h1"
-          }
-        },
-        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-text-1": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Developed in partnership with leading gastroenterologists and innovative food scientists, the mBIOTA Elemental™ Diet delivers essential nutrients, vitamins, and minerals, all with great taste. <\/p>",
-            "rich_content_area": "<br>",
-            "text_style": "body"
-          }
-        },
-        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-button-1": {
-          "type": "button",
-          "settings": {
-            "button_label": "Learn More",
-            "button_link": "shopify:\/\/pages\/elemental-diet",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-heading-1",
-        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-text-1",
-        "template--21199106670869__ac11af6f-d2a0-4a55-8c12-59aa5f555e07-button-1"
-      ],
-      "custom_css": []
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
     },
-    "shogun-custom-html_f3b45e93-ebed-441b-817a-cef9380a03cd": {
-      "settings": {
-        "html": "<style>.shg-box { position: relative; display: -webkit-box; display: -moz-box; display: -webkit-flex; display: -ms-flexbox; display: flex; width: 100%; flex-direction: column; -webkit-box-flex: 1; -moz-box-flex: 1; -webkit-flex: 1; -ms-flex: 1; \/** While `flex: 1` is enough here, we need to supply the rest of the parameters (`1 auto`) to keep compatibility with IE11. Otherwise, IE11 flex would break. *\/ flex: 1 1 auto; }.shg-box > .shg-box-content { z-index: 4; position: relative; }.shg-box-vertical-align-wrapper, .shg-box-vertical-center-wrapper { display: -webkit-box; display: -moz-box; display: -webkit-flex; display: -ms-flexbox; display: flex; width: 100%; }.shg-box-vertical-align-top { -webkit-box-pack: start; -ms-flex-pack: start; -webkit-justify-content: flex-start; justify-content: flex-start; }.shg-box-vertical-align-center, .shg-box-vertical-center { -webkit-box-pack: center; -ms-flex-pack: center; -webkit-justify-content: center; justify-content: center; }.shg-box-vertical-align-bottom { -webkit-box-pack: end; -ms-flex-pack: end; -webkit-justify-content: flex-end; justify-content: flex-end; }.shg-box-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; z-index: 3; pointer-events: none; }.shg-box-video-wrapper { \/* It's very important we don't create a new containing block for shg-box-video-wrapper Jarallax uses transforms + position: fixed to achieve it's parallaxing effect https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/CSS\/position position: fixed The element is removed from the normal document flow, and no space is created for the element in the page layout.  It is positioned relative to the initial containing block established by the viewport,  except when one of its ancestors has a transform, perspective, or filter property set to something other than none  (see the CSS Transforms Spec), or the will-change property is set to transform,  in which case that ancestor behaves as the containing block.  *\/ position: absolute; top: 0; left: 0; right: 0; bottom: 0; overflow: hidden; }\n<\/style>\n<div\n    class=\"shg-box-vertical-align-wrapper\">\n    <div\n      class=\"shg-box shg-c  shg-box-linked   \"\n      \n      id=\"s-f3b45e93-ebed-441b-817a-cef9380a03cd\"data-shg-href=\"https:\/\/mbiota.com\/blogs\/mbiota-news-and-research\"\n    >\n      <div class=\"shg-box-overlay\"><\/div><div class=\"shg-box-content\">\n        <div id=\"s-a8b80fc9-ed51-4222-9364-1c801e7e573b\"  class=\"shg-c  shg-align-left\">\n    <style>.slider {\n    width: 100%;\n    height: fit-content;\n    overflow: hidden;\n}\n\n.logos {\n    width: fit-content;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    animation: slide 20s linear infinite;\n}\n\n.logos img {\n    width: 240px;\n    margin: 0 5px;\n}\n\n@keyframes slide {\n    from {\n        transform: translateX(0);\n    }\n\n    to {\n        transform: translateX(-50%);\n    }\n}\n@media only screen and (max-width: 480px) {\n .logos img {\n    width: 175px;\n    margin: 0 0px;\n} \n  \n}\n\n<\/style>\n  \n    <div class=\"slider\">\n        <div class=\"logos\">\n          <img src=\"https:\/\/i.shgcdn.com\/7b3a54c8-38a8-4e70-acf5-ac56f96f7104\/\" alt=\"Forbes\">\n          <img src=\"https:\/\/i.shgcdn.com\/3daf5070-b83c-479d-be05-3130f0b0ecc1\/\" alt=\"Gastro\">\n           <img src=\"https:\/\/i.shgcdn.com\/2335113e-c919-457a-bcc0-b2576f62fa61\/\" alt=\"Inc\">\n           <img src=\"https:\/\/i.shgcdn.com\/ad94cd44-7470-411e-aa18-db7c109d16b7\/\" alt=\"Natural Practitioner\">\n           <img src=\"https:\/\/i.shgcdn.com\/2f115850-cd42-49d5-8856-87ad8a58e08a\/\" alt=\"HEalio\">\n           <img src=\"https:\/\/i.shgcdn.com\/d895c447-73fa-4f7d-96a8-f58116a03d03\/\" alt=\"Kevin MD\">\n           <img src=\"https:\/\/i.shgcdn.com\/d6a0da77-bb38-428d-96e9-ff811c98af5f\/\" alt=\"Med City News\">\n          <img src=\"https:\/\/i.shgcdn.com\/df37e463-fbed-44b6-82c6-8d1908582343\/\" alt=\"Clinical Gastroenterology and Hepatology\">\n          \n                    <img src=\"https:\/\/i.shgcdn.com\/7b3a54c8-38a8-4e70-acf5-ac56f96f7104\/\" alt=\"Forbes\">\n          <img src=\"https:\/\/i.shgcdn.com\/3daf5070-b83c-479d-be05-3130f0b0ecc1\/\" alt=\"Gastro\">\n           <img src=\"https:\/\/i.shgcdn.com\/2335113e-c919-457a-bcc0-b2576f62fa61\/\" alt=\"Inc\">\n           <img src=\"https:\/\/i.shgcdn.com\/ad94cd44-7470-411e-aa18-db7c109d16b7\/\" alt=\"Natural Practitioner\">\n           <img src=\"https:\/\/i.shgcdn.com\/2f115850-cd42-49d5-8856-87ad8a58e08a\/\" alt=\"HEalio\">\n           <img src=\"https:\/\/i.shgcdn.com\/d895c447-73fa-4f7d-96a8-f58116a03d03\/\" alt=\"Kevin MD\">\n           <img src=\"https:\/\/i.shgcdn.com\/d6a0da77-bb38-428d-96e9-ff811c98af5f\/\" alt=\"Med City News\">\n          <img src=\"https:\/\/i.shgcdn.com\/df37e463-fbed-44b6-82c6-8d1908582343\/\" alt=\"Clinical Gastroenterology and Hepatology\">\n            \n            \n            \n            \n           \n            \n\n        <\/div>\n    <\/div>\n\n<\/div>\n\n      <\/div>\n    <\/div>\n  <\/div><script class=\"__SHG_DATA__\" type=\"application\/json\">\n      {\n        \"__shgBox\": {\n          \"id\": \"s-f3b45e93-ebed-441b-817a-cef9380a03cd\",\n          \"url\": \"https:\/\/mbiota.com\/blogs\/mbiota-news-and-research\",\n          \"new_window\": false\n        }\n      }\n    <\/script>\n"
-      },
-      "type": "shogun-custom-html"
-    },
-    "slideshow_e9e36ad1-d56a-4d10-98c2-64d2502187a3": {
-      "type": "slideshow",
-      "settings": {
-        "layout": "full_bleed",
-        "slide_height": "adapt_image",
-        "slider_visual": "dots",
-        "auto_rotate": true,
-        "change_slides_speed": 5,
-        "image_behavior": "none",
-        "show_text_below": true,
-        "accessibility_info": ""
-      },
-      "blocks": {
-        "slide_3BnpUT": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/4.png",
-            "link2": "shopify:\/\/blogs\/mbiota-news-and-research",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "shopify:\/\/collections\/all",
-            "button_style_secondary": false,
-            "box_align": "middle-center",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "scheme-1",
-            "text_alignment_mobile": "center"
-          }
-        },
-        "slide_KW3nzm": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/3.png",
-            "link2": "shopify:\/\/blogs\/mbiota-news-and-research",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "shopify:\/\/collections\/all",
-            "button_style_secondary": false,
-            "box_align": "middle-center",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "scheme-1",
-            "text_alignment_mobile": "center"
-          }
-        },
-        "slide_nDzneJ": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/5.png",
-            "link2": "shopify:\/\/blogs\/mbiota-news-and-research",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "shopify:\/\/collections\/all",
-            "button_style_secondary": false,
-            "box_align": "middle-center",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "scheme-1",
-            "text_alignment_mobile": "center"
-          }
-        }
-      },
-      "block_order": [
-        "slide_3BnpUT",
-        "slide_KW3nzm",
-        "slide_nDzneJ"
-      ],
-      "custom_css": [],
-      "disabled": true
-    },
-    "multicolumn_9f81e0b9-285a-46d3-a866-a21cfd3a1697": {
-      "type": "multicolumn",
-      "settings": {
-        "color_hex": "",
-        "title": "<strong>Improved gut function<\/strong> in as little as two weeks",
-        "disclaimer_text": "References: 1. Rezaie, A., Chang, B. W., de Freitas Germano, J., Leite, G., Mathur, R., Houser, K., Hosseini, A., Brimberry, D., Rashid, M., Mehravar, S., Villanueva-Millan, M. J., Sanchez, M., Weitsman, S., Fajardo, C. M., Rivera, I. G., Joo, L., Chan, Y., Barlow, G. M., & Pimentel, M.  Effect, tolerability, and safety of exclusive palatable elemental diet in patients with intestinal microbial overgrowth. Clinical Gastroenterology and Hepatology. (2025). https:\/\/doi.org\/10.1016\/j.cgh.2025.03.002 2. Yamamoto, T., Nakahigashi, M., Umegae, S., Kitagawa, T. and Matsumoto, K. (2005) Impact of elemental diet on mucosal inflammation in patients with active Crohn's disease: Cytokine production and endoscopic and histological findings. Inflamm Bowel Dis, 11: 580-588",
-        "desktop_multicolumn": "custom_multicolumn",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "center",
-        "background_style": "none",
-        "button_label": "Learn More",
-        "button_link": "shopify:\/\/pages\/mbiota-clinical-trial-results",
-        "color_scheme": "inverse",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 100,
-        "padding_bottom": 96,
-        "padding_left": 36,
-        "padding_right": 36
-      },
-      "blocks": {
-        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-1": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/Clip_path_group.svg",
-            "title": "<a href=\"\/pages\/elemental-diets-for-irritable-bowel-syndrome-ibs\" title=\"Elemental Diets for Irritable Bowel Syndrome (IBS)\">IBS<\/a>",
-            "text": "<p>Elemental Diets contain only the simplest ingredients, allowing the gut to rest and recuperate.<\/p>",
-            "link_label": "",
-            "link": "shopify:\/\/pages\/elemental-diets-for-irritable-bowel-syndrome-ibs"
-          }
-        },
-        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-2": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/Nutrition_Icon_31ba1b99-661b-4f82-a1bd-04b132c69e4e.svg",
-            "title": "<a href=\"\/pages\/elemental-diets-for-sibo-imo\" title=\"Elemental Diets for SIBO & IMO\">SIBO<\/a>",
-            "text": "<p>In a clinical study, 83% of patients had a normalized breath test after 2 weeks.¹<\/p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-3": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/Ingredients_Icon_abbbd91e-3675-402d-a309-945e1cd23bdb.svg",
-            "title": "CROHN'S DISEASE",
-            "text": "<p>In a study, clinical remission was achieved in 71% of patients.<strong>²<\/strong><\/p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "727881ac-f9c9-4b9d-8ce3-81361565afb9": {
-          "type": "column",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/Antibotics_Icon_debba1a8-cceb-4173-9ee2-3dbacd274bda.svg",
-            "title": "Better Than Antibiotics",
-            "text": "<p>Clinically proven to be faster, far less expensive, and more effective than antibiotics.<\/p>",
-            "link_label": "",
-            "link": ""
-          },
-          "disabled": true
-        }
-      },
-      "block_order": [
-        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-1",
-        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-2",
-        "template--21199106670869__3758a38f-566f-4603-a77c-15e9080aaa9b-column-3",
-        "727881ac-f9c9-4b9d-8ce3-81361565afb9"
-      ],
-      "custom_css": []
-    },
-    "featured_collection_28edf93e-9a5e-4e7c-a2c3-5cb0552c120e": {
+    "featured_collection": {
       "type": "featured-collection",
       "settings": {
-        "title": "Two Flavor Options",
-        "custom_mbe_template": "custom_mbe_yes",
+        "title": "Featured products",
         "heading_size": "h2",
-        "description": "<p>Available in Original or Orange flavor, mBIOTA Elemental™ Diet powder is a fully elemental diet and medical food. Our game-changing feature: superior taste.<\/p>",
+        "description": "",
         "show_description": false,
         "description_style": "body",
-        "collection_shop_btn": "Order Now",
-        "collection_shop_btn_url": "shopify:\/\/pages\/shop-all-plans",
-        "products_to_show": 2,
-        "columns_desktop": 2,
+        "collection": "all",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
         "full_width": false,
-        "show_view_all": false,
+        "show_view_all": true,
         "view_all_style": "solid",
         "enable_desktop_slider": false,
-        "color_scheme": "scheme-1",
+        "swipe_on_mobile": false,
         "image_ratio": "adapt",
         "image_shape": "default",
-        "show_secondary_image": false,
+        "show_secondary_image": true,
         "show_vendor": false,
         "show_rating": false,
         "quick_add": "none",
         "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 100,
-        "padding_bottom": 92
-      },
-      "custom_css": []
-    },
-    "rich_text_8294a9fd-d00d-4b4c-bb60-fecc4186d26d": {
-      "type": "rich-text",
-      "settings": {
-        "desktop_content_position": "right",
-        "desktop_content_graphic": "no_image",
-        "content_alignment": "right",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 32,
-        "padding_bottom": 32
-      },
-      "blocks": {
-        "template--21199106670869__b604952e-7938-4ca7-b80b-adb10e98d3fe-heading-1": {
-          "type": "heading",
-          "settings": {
-            "heading": "Better Taste. Better Results.",
-            "heading_size": "h2"
-          }
-        },
-        "template--21199106670869__b604952e-7938-4ca7-b80b-adb10e98d3fe-text-1": {
-          "type": "text",
-          "settings": {
-            "text": "<p>A truly palatable Elemental Diet is finally here.<\/p>"
-          }
-        }
-      },
-      "block_order": [
-        "template--21199106670869__b604952e-7938-4ca7-b80b-adb10e98d3fe-heading-1",
-        "template--21199106670869__b604952e-7938-4ca7-b80b-adb10e98d3fe-text-1"
-      ],
-      "custom_css": []
-    },
-    "apps_37273fd2-a787-45ca-9fbb-0543e2af1ed4": {
-      "type": "apps",
-      "settings": {
-        "include_margins": true
-      },
-      "custom_css": []
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
-    "rich_text_bd683cd0-1f50-4612-aa6a-7bf78cf66341",
-    "image_banner_7ffc9b8a-a11a-47ce-b35e-958d22ffed16",
-    "image_with_text_83524ac1-0521-4f17-b1ce-90e4cdace291",
-    "shogun-custom-html_f3b45e93-ebed-441b-817a-cef9380a03cd",
-    "slideshow_e9e36ad1-d56a-4d10-98c2-64d2502187a3",
-    "multicolumn_9f81e0b9-285a-46d3-a866-a21cfd3a1697",
-    "featured_collection_28edf93e-9a5e-4e7c-a2c3-5cb0552c120e",
-    "rich_text_8294a9fd-d00d-4b4c-bb60-fecc4186d26d",
-    "apps_37273fd2-a787-45ca-9fbb-0543e2af1ed4"
+    "image_banner",
+    "featured_collection"
   ]
 }

@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Dela på Facebook",
-        "share_on_twitter": "Tweet på Twitter",
+        "share_on_twitter": "Dela på X",
         "share_on_pinterest": "Spara en pin på Pinterest"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -120,7 +120,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}<\/span> i varukorg",
         "note": "Visa kvantitetsregler",
         "min_of": "Min. {{ quantity }}",
-        "max_of": "Max. {{ quantity }}"
+        "max_of": "Max. {{ quantity }}",
+        "in_cart_aria_label": "Kvantitet ({{ quantity }} i varukorg)"
       },
       "price": {
         "from_price_html": "Från {{ price }}",
@@ -130,7 +131,7 @@
       },
       "share": "Dela den här produkten",
       "sold_out": "Slutsåld",
-      "unavailable": "Ej tillgänglig",
+      "unavailable": "Inte tillgängliga",
       "vendor": "Säljare",
       "video_exit_message": "{{ title }} öppnar helskärmsvideo i samma fönster.",
       "xr_button": "Visa i ditt utrymme",
@@ -154,6 +155,7 @@
         "load_video": "Spela videon {{ index }} i gallerivisning",
         "image_available": "Bilden {{ index }} är nu tillgänglig i gallerivisning"
       },
+      "nested_label": "{{ title }} för {{ parent_title }}",
       "view_full_details": "Visa alla uppgifter",
       "shipping_policy_html": "<a href=\"{{ link }}\">Frakt<\/a> beräknas i kassan.",
       "choose_options": "Välj alternativ",
@@ -171,14 +173,13 @@
         "title": "Volymprissättning",
         "note": "Volymprissättning är tillgängligt",
         "minimum": "Fler än {{ quantity }}",
-        "price_at_each": "för {{ price }}\/styck",
-        "price_range": "{{ minimum }}–{{ maximum }}"
+        "price_range": "{{ minimum }}–{{ maximum }}",
+        "price_at_each_html": "för {{ price }}\/st"
       },
       "product_variants": "Produktvarianter",
       "taxes_included": "Skatter ingår.",
       "duties_included": "Tullavgifter ingår.",
-      "duties_and_taxes_included": "Tullavgifter och skatter ingår.",
-      "include_taxes": "Skatt ingår."
+      "duties_and_taxes_included": "Tullavgifter och skatter ingår."
     },
     "modal": {
       "label": "Mediagalleri"
@@ -304,11 +305,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "Tullavgifter ingår. Skatter, rabatter och <a href=\"{{ link }}\">fraktkostnad<\/a> beräknas i kassan.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Tullavgifter ingår. Skatter, rabatter och fraktkostnad beräknas i kassan.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Skatter, rabatter och <a href=\"{{ link }}\">fraktkostnad<\/a> beräknas i kassan.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "Skatter, rabatter och fraktkostnad beräknas i kassan.",
-      "taxes_and_shipping_policy_at_checkout_html": "Skatter, rabatter och <a href=\"{{ link }}\">leverans<\/a> beräknas i kassan",
-      "taxes_included_but_shipping_at_checkout": "Skatt ingår och leverans och rabatter beräknas i kassan",
-      "taxes_included_and_shipping_policy_html": "Skatt ingår. <a href=\"{{ link }}\">Leverans<\/a> och rabatter beräknas i kassan.",
-      "taxes_and_shipping_at_checkout": "Skatter, rabatter och leverans beräknas i kassan"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "Skatter, rabatter och fraktkostnad beräknas i kassan."
     },
     "footer": {
       "payment": "Betalningsmetoder"

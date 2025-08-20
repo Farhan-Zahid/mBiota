@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Udostępnij na Facebooku",
-        "share_on_twitter": "Tweetuj na Twitterze",
+        "share_on_twitter": "Udostępnij na platformie X",
         "share_on_pinterest": "Przypnij do tablicy Pinterest"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -129,7 +129,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}<\/span> w koszyku",
         "note": "Wyświetl reguły ilości",
         "min_of": "Min. {{ quantity }}",
-        "max_of": "Maks. {{ quantity }}"
+        "max_of": "Maks. {{ quantity }}",
+        "in_cart_aria_label": "Ilość ({{ quantity }} w koszyku)"
       },
       "price": {
         "from_price_html": "Od {{ price }}",
@@ -156,6 +157,7 @@
         "load_video": "Odtwórz film {{ index }} w widoku galerii",
         "image_available": "Obraz {{ index }} jest teraz dostępny w widoku galerii"
       },
+      "nested_label": "{{ title }} za {{ parent_title }}",
       "view_full_details": "Pokaż kompletne dane",
       "shipping_policy_html": "<a href=\"{{ link }}\">Koszt wysyłki<\/a> obliczony przy realizacji zakupu.",
       "choose_options": "Wybierz opcje",
@@ -173,14 +175,13 @@
         "title": "Ceny zależne od wolumenu",
         "note": "Ceny zależne od wolumenu są dostępne",
         "minimum": "{{ quantity }}+",
-        "price_at_each": "{{ price }}\/szt.",
-        "price_range": "{{ minimum }} - {{ maximum }}"
+        "price_range": "{{ minimum }} - {{ maximum }}",
+        "price_at_each_html": "{{ price }}\/szt."
       },
       "product_variants": "Warianty produktów",
       "taxes_included": "Z wliczonymi podatkami.",
       "duties_included": "Z wliczonymi cłami.",
-      "duties_and_taxes_included": "Z wliczonymi cłami i podatkami.",
-      "include_taxes": "Z wliczonym podatkiem."
+      "duties_and_taxes_included": "Z wliczonymi cłami i podatkami."
     },
     "modal": {
       "label": "Galeria multimediów"
@@ -324,11 +325,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "Z wliczonymi cłami. Obliczenie podatków, rabatów i <a href=\"{{ link }}\">wysyłki<\/a> przy realizacji zakupu.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Z wliczonymi cłami. Obliczenie podatków, rabatów i wysyłki przy realizacji zakupu.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Obliczenie podatków, rabatów i <a href=\"{{ link }}\">wysyłki<\/a> przy realizacji zakupu.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "Obliczenie podatków, rabatów i wysyłki przy realizacji zakupu.",
-      "taxes_and_shipping_policy_at_checkout_html": "Podatki, rabaty i <a href=\"{{ link }}\">wysyłki<\/a> obliczane przy realizacji zakupu",
-      "taxes_included_but_shipping_at_checkout": "Podatek wliczony w cenę, koszty wysyłki i rabaty są obliczane przy realizacji zakupu",
-      "taxes_included_and_shipping_policy_html": "Z wliczonym podatkiem. Koszt wysyłki obliczony przy realizacji zakupu. <a href=\"{{ link }}\">Wysyłka<\/a> i rabaty obliczone przy realizacji zakupu.",
-      "taxes_and_shipping_at_checkout": "Podatki, rabaty i wysyłki obliczane przy realizacji zakupu"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "Obliczenie podatków, rabatów i wysyłki przy realizacji zakupu."
     },
     "footer": {
       "payment": "Metody płatności"

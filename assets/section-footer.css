@@ -7,10 +7,8 @@
 }
 
 .footer__content-top {
-  padding-bottom: 0rem;
+  padding-bottom: 5rem;
   display: block;
-  padding-left: 2rem;
-  padding-right: 2rem;
 }
 
 @media screen and (max-width: 749px) {
@@ -29,8 +27,9 @@
   }
 
   .footer__content-top {
-    padding-left: 3rem;
-    padding-right: 3rem;
+    padding-bottom: 3rem;
+    padding-left: calc(4rem / var(--font-body-scale));
+    padding-right: calc(4rem / var(--font-body-scale));
   }
 }
 
@@ -110,7 +109,7 @@
 }
 
 .footer-block:only-child:last-child {
-  text-align: left;
+  text-align: center;
   max-width: 76rem;
   margin: 0 auto;
 }
@@ -119,10 +118,6 @@
   .footer-block {
     display: block;
     margin-top: 0;
-  }
-  .footer-block:only-child:last-child {
-    max-width: none;
-    margin: 0;
   }
 }
 
@@ -155,14 +150,14 @@
 }
 
 .footer-block__heading {
-  margin-bottom: 2.5rem;
+  margin-bottom: 2rem;
   margin-top: 0;
-  color: #fff;
+  font-size: calc(var(--font-heading-scale) * 1.6rem);
 }
 
 @media screen and (min-width: 990px) {
   .footer-block__heading {
-    font-size: 2rem;
+    font-size: calc(var(--font-heading-scale) * 1.8rem);
   }
 }
 
@@ -242,7 +237,7 @@
   .footer__follow-on-shop,
   .footer-block__newsletter {
     display: flex;
-    justify-content: flex-start;
+    justify-content: center;
   }
 
   .footer-block__newsletter {
@@ -296,7 +291,7 @@
 }
 
 .footer__copyright {
-  text-align: left;
+  text-align: center;
   margin-top: 1.5rem;
 }
 
@@ -342,18 +337,18 @@
 
 .footer-block__details-content .list-menu__item--link,
 .copyright__content a {
-  color: #fff;
+  color: rgba(var(--color-foreground), 0.75);
 }
 
 .footer-block__details-content .list-menu__item--active {
   transition: text-decoration-thickness var(--duration-short) ease;
-  color: #fff;
+  color: rgb(var(--color-foreground));
 }
 
 @media screen and (min-width: 750px) {
   .footer-block__details-content .list-menu__item--link:hover,
   .copyright__content a:hover {
-    color: #fff;
+    color: rgb(var(--color-foreground));
     text-decoration: underline;
     text-underline-offset: 0.3rem;
   }
@@ -373,7 +368,7 @@
 @media screen and (min-width: 750px) {
   .footer-block__details-content .list-menu__item--link {
     display: inline-block;
-    font-size: 1.5rem;
+    font-size: 1.4rem;
   }
 
   .footer-block__details-content > :first-child .list-menu__item--link {
@@ -441,8 +436,6 @@
 
 .footer-block__brand-info .footer__list-social.list-social {
   justify-content: flex-start;
-  margin-left: -1.3rem;
-  margin-right: -1.3rem;
 }
 
 .footer-block__details-content .placeholder-svg {

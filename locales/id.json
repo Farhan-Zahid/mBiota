@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Bagikan di Facebook",
-        "share_on_twitter": "Tweet di Twitter",
+        "share_on_twitter": "Bagikan di X",
         "share_on_pinterest": "Pin di Pinterest"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -121,7 +121,8 @@
         "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}<\/span> di keranjang",
         "note": "Lihat aturan kuantitas",
         "min_of": "Min. {{ quantity }}",
-        "max_of": "Maks. {{ quantity }}"
+        "max_of": "Maks. {{ quantity }}",
+        "in_cart_aria_label": "Jumlah ({{ quantity }} di keranjang)"
       },
       "price": {
         "from_price_html": "Dari {{ price }}",
@@ -155,6 +156,7 @@
         "load_video": "Putar video {{ index }} di tampilan galeri",
         "image_available": "Gambar {{ index }} kini tersedia di tampilan galeri"
       },
+      "nested_label": "{{ title }} untuk {{ parent_title }}",
       "view_full_details": "Lihat detail lengkap",
       "shipping_policy_html": "<a href=\"{{ link }}\">Biaya pengiriman<\/a> dihitung saat checkout.",
       "choose_options": "Pilih opsi",
@@ -172,13 +174,12 @@
         "title": "Harga Volume",
         "note": "Harga volume tersedia",
         "minimum": "{{ quantity }}+",
-        "price_at_each": "harga {{ price }}\/satuan",
-        "price_range": "{{ minimum }} - {{ maximum }}"
+        "price_range": "{{ minimum }} - {{ maximum }}",
+        "price_at_each_html": "di {{ price }}\/satuan"
       },
       "taxes_included": "Termasuk pajak.",
       "duties_included": "Termasuk bea cukai.",
-      "duties_and_taxes_included": "Termasuk bea cukai dan pajak.",
-      "include_taxes": "Termasuk pajak."
+      "duties_and_taxes_included": "Termasuk bea cukai dan pajak."
     },
     "modal": {
       "label": "Galeri media"
@@ -304,11 +305,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "Termasuk bea cukai. Pajak, diskon, dan <a href=\"{{ link }}\">biaya pengiriman<\/a> dihitung saat checkout.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Termasuk bea cukai. Pajak, diskon, dan biaya pengiriman dihitung saat checkout.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Pajak, diskon, dan <a href=\"{{ link }}\">biaya pengiriman<\/a> dihitung saat checkout.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "Pajak, diskon, dan biaya pengiriman dihitung saat checkout.",
-      "taxes_and_shipping_policy_at_checkout_html": "Pajak, Diskon dan <a href=\"{{ link }}\">biaya pengiriman<\/a> dihitung saat checkout",
-      "taxes_included_but_shipping_at_checkout": "Pajak yang berlaku dan biaya pengiriman serta diskon dihitung saat checkout",
-      "taxes_included_and_shipping_policy_html": "Termasuk pajak. <a href=\"{{ link }}\">Biaya pengiriman<\/a> dan diskon dihitung saat checkout.",
-      "taxes_and_shipping_at_checkout": "Pajak, diskon dan biaya pengiriman dihitung saat checkout"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "Pajak, diskon, dan biaya pengiriman dihitung saat checkout."
     },
     "footer": {
       "payment": "Metode pembayaran"

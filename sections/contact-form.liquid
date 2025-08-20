@@ -14,7 +14,7 @@
   }
 {%- endstyle -%}
 
-<div class="color-{{ section.settings.color_scheme }} gradient" id="contact">
+<div class="color-{{ section.settings.color_scheme }} gradient">
   <div class="contact page-width page-width--narrow section-{{ section.id }}-padding">
     {%- if section.settings.heading != blank -%}
       <h2 class="title title-wrapper--no-top-margin inline-richtext {{ section.settings.heading_size }}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
@@ -23,11 +23,6 @@
     {%- else -%}
       <h2 class="visually-hidden">{{ 'templates.contact.form.title' | t }}</h2>
     {%- endif -%}
-    {%- if section.settings.description_text != blank -%}
-      <div class="contact-form-description">
-        {{ section.settings.description_text }}
-      </div>
-    {%- endif -%}    
     {%- liquid
       assign contact_form_class = 'isolate'
       if settings.animations_reveal_on_scroll
@@ -37,13 +32,13 @@
     {%- form 'contact', id: 'ContactForm', class: contact_form_class -%}
       {%- if form.posted_successfully? -%}
         <h2 class="form-status form-status-list form__message" tabindex="-1" autofocus>
-          {% render 'icon-success' %}
+          {{- 'icon-success.svg' | inline_asset_content -}}
           {{ 'templates.contact.form.post_success' | t }}
         </h2>
       {%- elsif form.errors -%}
         <div class="form__message">
           <h2 class="form-status caption-large text-body" role="alert" tabindex="-1" autofocus>
-            {% render 'icon-error' %}
+            {{- 'icon-error.svg' | inline_asset_content -}}
             {{ 'templates.contact.form.error_heading' | t }}
           </h2>
         </div>
@@ -94,7 +89,9 @@
             <small class="contact__field-error" id="ContactForm-email-error">
               <span class="visually-hidden">{{ 'accessibility.error' | t }}</span>
               <span class="form__message">
-                {%- render 'icon-error' -%}
+                <span class="svg-wrapper">
+                  {{- 'icon-error.svg' | inline_asset_content -}}
+                </span>
                 {{- form.errors.translated_fields.email | capitalize }}
                 {{ form.errors.messages.email -}}
               </span>
@@ -102,8 +99,6 @@
           {%- endif -%}
         </div>
       </div>
-
-     
       <div class="field">
         <input
           type="tel"
@@ -132,7 +127,7 @@
         </label>
       </div>
       <div class="contact__button">
-        <button type="submit" class="btn__effect">
+        <button type="submit" class="button">
           {{ 'templates.contact.form.send' | t }}
         </button>
       </div>
@@ -155,12 +150,6 @@
       "default": "t:sections.contact-form.settings.title.default",
       "label": "t:sections.contact-form.settings.title.label"
     },
-    {
-      "type": "textarea",
-      "id": "description_text",
-      "default": "Description",
-      "label": "Description"
-    },      
     {
       "type": "select",
       "id": "heading_size",
