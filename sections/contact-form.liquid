@@ -14,7 +14,7 @@
   }
 {%- endstyle -%}
 
-<div class="color-{{ section.settings.color_scheme }} gradient" id="contact">
+<div class="color-{{ section.settings.color_scheme }} gradient">
   <div class="contact page-width page-width--narrow section-{{ section.id }}-padding">
     {%- if section.settings.heading != blank -%}
       <h2 class="title title-wrapper--no-top-margin inline-richtext {{ section.settings.heading_size }}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
@@ -23,11 +23,6 @@
     {%- else -%}
       <h2 class="visually-hidden">{{ 'templates.contact.form.title' | t }}</h2>
     {%- endif -%}
-    {%- if section.settings.description_text != blank -%}
-      <div class="contact-form-description">
-        {{ section.settings.description_text }}
-      </div>
-    {%- endif -%}    
     {%- liquid
       assign contact_form_class = 'isolate'
       if settings.animations_reveal_on_scroll
@@ -102,8 +97,6 @@
           {%- endif -%}
         </div>
       </div>
-
-     
       <div class="field">
         <input
           type="tel"
@@ -132,7 +125,7 @@
         </label>
       </div>
       <div class="contact__button">
-        <button type="submit" class="btn__effect">
+        <button type="submit" class="button">
           {{ 'templates.contact.form.send' | t }}
         </button>
       </div>
@@ -155,12 +148,6 @@
       "default": "t:sections.contact-form.settings.title.default",
       "label": "t:sections.contact-form.settings.title.label"
     },
-    {
-      "type": "textarea",
-      "id": "description_text",
-      "default": "Description",
-      "label": "Description"
-    },      
     {
       "type": "select",
       "id": "heading_size",

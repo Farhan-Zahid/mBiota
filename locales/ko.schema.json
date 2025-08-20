@@ -56,8 +56,8 @@
       "name": "소셜 미디어",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X \/ Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -1568,10 +1568,6 @@
             "option_2": "표준",
             "option_3": "대량"
           }
-        },
-        "enable_quick_buy": {
-          "label": "빠른 추가 버튼 활성화",
-          "info": "팝업 또는 서랍식 카트 유형에 가장 알맞습니다."
         }
       }
     },
@@ -1678,7 +1674,7 @@
           "name": "이형 상품 피커",
           "settings": {
             "picker_type": {
-              "label": "유형",
+              "label": "스타일",
               "options__1": {
                 "label": "드롭다운"
               },
@@ -2561,7 +2557,7 @@
           "name": "이형 상품 피커",
           "settings": {
             "picker_type": {
-              "label": "유형",
+              "label": "스타일",
               "options__1": {
                 "label": "드롭다운"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "모바일 레이아웃"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "작게"
-          },
-          "options__2": {
-            "label": "보통"
-          },
-          "options__3": {
-            "label": "크게"
-          },
-          "label": "제목 크기"
         }
       },
       "blocks": {

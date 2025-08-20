@@ -56,8 +56,8 @@
       "name": "โซเชียลมีเดีย",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X\/Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -1568,10 +1568,6 @@
             "option_2": "มาตรฐาน",
             "option_3": "หลายรายการ"
           }
-        },
-        "enable_quick_buy": {
-          "label": "เปิดใช้งานปุ่มซื้อด่วน",
-          "info": "ปรับให้มีประสิทธิภาพสูงสุดด้วยประเภทตะกร้าสินค้าแบบป๊อปอัปหรือแบบลิ้นชัก"
         }
       }
     },
@@ -1678,7 +1674,7 @@
           "name": "รายการตัวเลือกสินค้า",
           "settings": {
             "picker_type": {
-              "label": "ประเภท",
+              "label": "รูปแบบ",
               "options__1": {
                 "label": "ดรอปดาวน์"
               },
@@ -2561,7 +2557,7 @@
           "name": "รายการตัวเลือกสินค้า",
           "settings": {
             "picker_type": {
-              "label": "ประเภท",
+              "label": "รูปแบบ",
               "options__1": {
                 "label": "ดรอปดาวน์"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "เลย์เอาต์สำหรับมือถือ"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "เล็ก"
-          },
-          "options__2": {
-            "label": "ปานกลาง"
-          },
-          "options__3": {
-            "label": "ใหญ่"
-          },
-          "label": "ขนาดของส่วนหัว"
         }
       },
       "blocks": {

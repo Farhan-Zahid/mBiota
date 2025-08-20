@@ -1,4 +1,5 @@
 {
+  "name": "t:sections.header.name",
   "type": "header",
   "sections": {
     "announcement-bar": {
@@ -7,47 +8,34 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Now accepting HSA\/FSA on eligible orders!",
-            "link": "shopify:\/\/pages\/mbiota-hsa-fsa-eligible-truemed"
+            "text": "Welcome to our store",
+            "link": ""
           }
         }
       },
       "block_order": [
         "announcement-bar-0"
       ],
-      "settings": {
-        "color_scheme": "scheme-04503f3c-0db9-4f6d-879a-a1dd3e99ba82",
-        "show_line_separator": false,
-        "show_social": false,
-        "auto_rotate": false,
-        "change_slides_speed": 5,
-        "enable_country_selector": false,
-        "enable_language_selector": false
-      }
+      "settings": {}
     },
     "header": {
       "type": "header",
       "settings": {
         "logo_position": "middle-left",
-        "shop_btn": "Shop Now",
-        "shop_btn_url": "shopify:\/\/pages\/shop-all-plans",
         "menu": "main-menu",
         "menu_type_desktop": "dropdown",
         "sticky_header_type": "on-scroll-up",
         "show_line_separator": true,
-        "color_scheme": "scheme-8601d937-2b6e-436a-94b7-86642a07fe25",
-        "menu_color_scheme": "scheme-8601d937-2b6e-436a-94b7-86642a07fe25",
+        "color_scheme": "scheme-1",
         "enable_country_selector": true,
         "enable_language_selector": true,
-        "enable_customer_avatar": true,
-        "mobile_logo_position": "left",
+        "mobile_logo_position": "center",
         "margin_bottom": 0,
-        "padding_top": 24,
+        "padding_top": 20,
         "padding_bottom": 20
       }
     }
   },
-  "name": "t:sections.header.name",
   "order": [
     "announcement-bar",
     "header"

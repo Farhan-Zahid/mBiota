@@ -56,8 +56,8 @@
       "name": "Sociální sítě",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X\/Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -139,7 +139,7 @@
           "label": "Povolit návrhy hledaných výrazů"
         },
         "predictive_search_show_vendor": {
-          "label": "Zobrazit dodavatele produktu",
+          "label": "Zobrazit vendora produktu",
           "info": "Zobrazuje se v případě, že jsou povoleny návrhy hledaných výrazů."
         },
         "predictive_search_show_price": {
@@ -1568,10 +1568,6 @@
             "option_2": "Standardní",
             "option_3": "Hromadné"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Povolit tlačítko Rychlé přidání",
-          "info": "Je optimální pro košík typu vyskakovací okno nebo výsuvný košík."
         }
       }
     },
@@ -1684,10 +1680,10 @@
           "name": "Selektor množství"
         },
         "variant_picker": {
-          "name": "Výběr varianty",
+          "name": "Selektor variant",
           "settings": {
             "picker_type": {
-              "label": "Typ",
+              "label": "Styl",
               "options__1": {
                 "label": "Rozevírací nabídka"
               },
@@ -2558,10 +2554,10 @@
           "name": "Selektor množství"
         },
         "variant_picker": {
-          "name": "Výběr varianty",
+          "name": "Selektor variant",
           "settings": {
             "picker_type": {
-              "label": "Typ",
+              "label": "Styl",
               "options__1": {
                 "label": "Rozevírací nabídka"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "Mobilní rozvržení"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Malý"
-          },
-          "options__2": {
-            "label": "Střední"
-          },
-          "options__3": {
-            "label": "Velký"
-          },
-          "label": "Velikost nadpisu"
         }
       },
       "blocks": {

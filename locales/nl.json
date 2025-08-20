@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Delen op Facebook",
-        "share_on_twitter": "Twitteren op Twitter",
+        "share_on_twitter": "Delen op X",
         "share_on_pinterest": "Pinnen op Pinterest"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (voorheen Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -177,8 +177,7 @@
       "product_variants": "Productvarianten",
       "taxes_included": "Belastingen inbegrepen.",
       "duties_included": "Douanerechten inbegrepen.",
-      "duties_and_taxes_included": "Douanerechten en belastingen inbegrepen.",
-      "include_taxes": "Inclusief btw."
+      "duties_and_taxes_included": "Douanerechten en belastingen inbegrepen."
     },
     "modal": {
       "label": "Mediagalerij"
@@ -304,11 +303,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "Douanerechten inbegrepen. Belastingen, kortingen en <a href=\"{{ link }}\">verzending<\/a> worden bij de checkout berekend.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Douanerechten inbegrepen. Belastingen, kortingen en verzending worden bij de checkout berekend.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Belastingen, kortingen en <a href=\"{{ link }}\">verzending<\/a> worden bij de checkout berekend.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "Belastingen, kortingen en verzending worden bij de checkout berekend.",
-      "taxes_and_shipping_policy_at_checkout_html": "Belastingen, kortingen en <a href=\"{{ link }}\">verzending<\/a> worden bij de checkout berekend",
-      "taxes_included_but_shipping_at_checkout": "Inclusief belasting; verzendkosten en kortingen worden bij de checkout berekend",
-      "taxes_included_and_shipping_policy_html": "Inclusief belasting. <a href=\"{{ link }}\">Verzending<\/a> en kortingen worden bij de checkout berekend.",
-      "taxes_and_shipping_at_checkout": "Belastingen, kortingen en verzending worden bij de checkout berekend"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "Belastingen, kortingen en verzending worden bij de checkout berekend."
     },
     "footer": {
       "payment": "Betaalmethoden"

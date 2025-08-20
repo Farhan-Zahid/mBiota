@@ -56,8 +56,8 @@
       "name": "Social media",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X \/ Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -1568,10 +1568,6 @@
             "option_2": "Standard",
             "option_3": "Blocco"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Abilita il pulsante di aggiunta rapida",
-          "info": "L'ideale in caso di pop up o di tipo di carrello a finestra."
         }
       }
     },
@@ -1687,7 +1683,7 @@
           "name": "Selettore di variante",
           "settings": {
             "picker_type": {
-              "label": "Tipo",
+              "label": "Stile",
               "options__1": {
                 "label": "Menu a discesa"
               },
@@ -1952,7 +1948,7 @@
               "label": "Proporzioni immagine",
               "options": {
                 "option_1": "Verticale",
-                "option_2": "Square"
+                "option_2": "Quadrate"
               }
             },
             "enable_quick_add": {
@@ -2561,7 +2557,7 @@
           "name": "Selettore di variante",
           "settings": {
             "picker_type": {
-              "label": "Tipo",
+              "label": "Stile",
               "options__1": {
                 "label": "Menu a discesa"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "Layout dispositivo mobile"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Piccola"
-          },
-          "options__2": {
-            "label": "Media"
-          },
-          "options__3": {
-            "label": "Grande"
-          },
-          "label": "Dimensione titolo"
         }
       },
       "blocks": {

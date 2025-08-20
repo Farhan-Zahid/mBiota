@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Facebookでシェアする",
-        "share_on_twitter": "Twitterにツイートする",
+        "share_on_twitter": "Xで共有する",
         "share_on_pinterest": "Pinterestでピンする"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -177,8 +177,7 @@
       },
       "taxes_included": "税込。",
       "duties_included": "関税込。",
-      "duties_and_taxes_included": "関税と税金が含まれます。",
-      "include_taxes": "税込"
+      "duties_and_taxes_included": "関税と税金が含まれます。"
     },
     "modal": {
       "label": "メディアギャラリー"
@@ -304,11 +303,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "関税込。税、ディスカウント、および<a href=\"{{ link }}\">配送料<\/a>はチェックアウト時に計算されます。",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "関税込。税、ディスカウント、および配送料はチェックアウト時に計算されます。",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "税、ディスカウント、および<a href=\"{{ link }}\">配送料<\/a>はチェックアウト時に計算されます。",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "税、ディスカウント、および配送料はチェックアウト時に計算されます。",
-      "taxes_and_shipping_policy_at_checkout_html": "税、ディスカウント、および<a href=\"{{ link }}\">配送料<\/a>はチエックアウト時に計算されます",
-      "taxes_included_but_shipping_at_checkout": "税込みで、配送料とディスカウントはチェックアアウト時に計算されます",
-      "taxes_included_and_shipping_policy_html": "税込。<a href=\"{{ link }}\">配送料<\/a>とディスカウントはチエックアウト時に計算されます",
-      "taxes_and_shipping_at_checkout": "税、ディスカウント、および配送料はチエックアウト時に計算されます"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "税、ディスカウント、および配送料はチェックアウト時に計算されます。"
     },
     "footer": {
       "payment": "決済方法"

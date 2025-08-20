@@ -56,8 +56,8 @@
       "name": "Truyền thông xã hội",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X\/Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -1568,10 +1568,6 @@
             "option_2": "Tiêu chuẩn",
             "option_3": "Số lượng lớn"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Bật nút thêm nhanh",
-          "info": "Tối ưu với cửa sổ bật lên hoặc giỏ hàng kiểu ngăn kéo."
         }
       }
     },
@@ -1687,7 +1683,7 @@
           "name": "Trình chọn mẫu mã",
           "settings": {
             "picker_type": {
-              "label": "Loại",
+              "label": "Kiểu",
               "options__1": {
                 "label": "Menu thả xuống"
               },
@@ -2561,7 +2557,7 @@
           "name": "Trình chọn mẫu mã",
           "settings": {
             "picker_type": {
-              "label": "Loại",
+              "label": "Kiểu",
               "options__1": {
                 "label": "Menu thả xuống"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "Bố cục trên thiết bị di động"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Nhỏ"
-          },
-          "options__2": {
-            "label": "Trung bình"
-          },
-          "options__3": {
-            "label": "Lớn"
-          },
-          "label": "Cỡ tiêu đề"
         }
       },
       "blocks": {

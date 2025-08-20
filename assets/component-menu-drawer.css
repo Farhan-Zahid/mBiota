@@ -85,7 +85,7 @@ details[open].menu-opening > .menu-drawer__submenu {
 }
 
 .menu-drawer__navigation {
-  padding: 1rem 0;
+  padding: 3rem 0;
 }
 
 .menu-drawer__inner-submenu {
@@ -99,7 +99,7 @@ details[open].menu-opening > .menu-drawer__submenu {
 }
 
 .menu-drawer__menu-item {
-  padding: 1.4rem 3rem;
+  padding: 1.1rem 3rem;
   text-decoration: none;
   font-size: 1.8rem;
 }
@@ -169,7 +169,7 @@ details[open].menu-opening > .menu-drawer__submenu {
 
 .menu-drawer__utility-links {
   padding: 0;
-  background-color: #f9f9f7;
+  background-color: rgba(var(--color-foreground), 0.03);
   position: relative;
 }
 

@@ -56,8 +56,8 @@
       "name": "Redes sociales",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X \/ Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -1568,10 +1568,6 @@
             "option_2": "Estándar",
             "option_3": "Masivo"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Activar botón de agregado rápido",
-          "info": "Funciona de manera óptima con ventanas emergentes o carritos laterales."
         }
       }
     },
@@ -1687,7 +1683,7 @@
           "name": "Selector de variante",
           "settings": {
             "picker_type": {
-              "label": "Tipo",
+              "label": "Estilo",
               "options__1": {
                 "label": "Desplegable"
               },
@@ -2561,7 +2557,7 @@
           "name": "Selector de variante",
           "settings": {
             "picker_type": {
-              "label": "Tipo",
+              "label": "Estilo",
               "options__1": {
                 "label": "Desplegable"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "Diseño para móviles"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Pequeña"
-          },
-          "options__2": {
-            "label": "Mediana"
-          },
-          "options__3": {
-            "label": "Grande"
-          },
-          "label": "Tamaño del título"
         }
       },
       "blocks": {

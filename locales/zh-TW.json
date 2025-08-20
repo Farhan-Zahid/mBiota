@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "分享至 Facebook",
-        "share_on_twitter": "在 Twitter 上發佈 Twitter 貼文",
+        "share_on_twitter": "分享至 X",
         "share_on_pinterest": "在 Pinterest 上發佈 Pin 貼文"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -177,8 +177,7 @@
       },
       "taxes_included": "已包含稅額。",
       "duties_included": "已包含關稅。",
-      "duties_and_taxes_included": "已包含關稅和稅額。",
-      "include_taxes": "內含稅金。"
+      "duties_and_taxes_included": "已包含關稅和稅額。"
     },
     "modal": {
       "label": "媒體庫"
@@ -304,11 +303,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "已包含關稅。結帳時計算稅額、折扣和<a href=\"{{ link }}\">運費<\/a>。",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "已包含關稅。結帳時計算稅額、折扣和運費。",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "結帳時計算稅額、折扣和<a href=\"{{ link }}\">運費<\/a>。",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "結帳時計算稅額、折扣和運費。",
-      "taxes_and_shipping_policy_at_checkout_html": "結帳時計算稅金、折扣和<a href=\"{{ link }}\">運費<\/a>",
-      "taxes_included_but_shipping_at_checkout": "內含稅金，結帳時計算運費和折扣",
-      "taxes_included_and_shipping_policy_html": "內含稅金。結帳時計算<a href=\"{{ link }}\">運費<\/a>和折扣。",
-      "taxes_and_shipping_at_checkout": "結帳時計算稅金、折扣和運費"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "結帳時計算稅額、折扣和運費。"
     },
     "footer": {
       "payment": "付款方式"

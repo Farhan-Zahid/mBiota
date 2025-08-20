@@ -56,8 +56,8 @@
       "name": "Media społecznościowe",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X \/ Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -1568,10 +1568,6 @@
             "option_2": "Standard",
             "option_3": "Zbiorczo"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Włącz przycisk szybkiego dodawania",
-          "info": "Optymalny dla wózków w wyskakującym okienku lub wysuwanych."
         }
       }
     },
@@ -1687,7 +1683,7 @@
           "name": "Selektor wariantów",
           "settings": {
             "picker_type": {
-              "label": "Typ",
+              "label": "Styl",
               "options__1": {
                 "label": "Lista rozwijana"
               },
@@ -2561,7 +2557,7 @@
           "name": "Selektor wariantów",
           "settings": {
             "picker_type": {
-              "label": "Typ",
+              "label": "Styl",
               "options__1": {
                 "label": "Lista rozwijana"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "Układ na urządzeniu mobilnym"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Mały"
-          },
-          "options__2": {
-            "label": "Średni"
-          },
-          "options__3": {
-            "label": "Duży"
-          },
-          "label": "Rozmiar nagłówka"
         }
       },
       "blocks": {
@@ -3420,7 +3404,7 @@
       }
     },
     "quick-order-list": {
-      "name": "Szybka lista zamówień",
+      "name": "Lista szybkich zamówień",
       "settings": {
         "show_image": {
           "label": "Pokaż obrazy"
@@ -3430,7 +3414,7 @@
         }
       },
       "presets": {
-        "name": "Szybka lista zamówień"
+        "name": "Lista szybkich zamówień"
       }
     }
   }

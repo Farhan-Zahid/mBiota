@@ -4,26 +4,22 @@
   justify-content: flex-end;
 }
 
-@media only screen and (max-width: 989px) {
+@media only screen and (max-width: 749px) {
   .list-social {
-    justify-content: flex-start;
+    justify-content: center;
   }
 }
 
 .list-social__item .icon {
-  /* #region mBIOTA Elemental */
-  height: 2.6rem;
-  width: 2.6rem;
-  /* #endregion */   
+  height: 2.2rem;
+  width: 2.2rem;
 }
 
 .list-social__link {
   align-items: center;
   display: flex;
-  /* #region mBIOTA Elemental */
-  padding: 1.1rem 1rem;
-  color: #fff;
-  /* #endregion */   
+  padding: 1.1rem;
+  color: rgb(var(--color-foreground));
 }
 
 .utility-bar .list-social__link {
@@ -33,10 +29,4 @@
 
 .list-social__link:hover .icon {
   transform: scale(1.07);
-}
-
-@media only screen and (max-width: 989px) {
-  .list-social .list-social__item:first-child a {
-   padding-left: 0;
-  }
 }

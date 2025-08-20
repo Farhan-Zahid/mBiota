@@ -75,7 +75,9 @@
                 sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 130 | divided_by: 4 }}px, (min-width: 990px) calc((100vw - 130px) / 4), (min-width: 750px) calc((100vw - 120px) / 3), calc((100vw - 35px) / 2)"
                 alt="{{ card_product.featured_media.alt | escape }}"
                 class="motion-reduce"
-              {% if forloop_index < 3 %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %}
+                {% unless lazy_load == false %}
+                  loading="lazy"
+                {% endunless %}
                 width="{{ card_product.featured_media.width }}"
                 height="{{ card_product.featured_media.height }}"
               >
@@ -285,11 +287,6 @@
               {% endif %}
             {%- endif -%}
           </div>
-        </div>
-        <div class="card__button">
-          <span class="btn__effect">
-            <span>Order Now</span>
-          </span>                 
         </div>
         {% assign product_form_id = 'quick-add-' | append: section_id | append: card_product.id %}
         {% if quick_add == 'standard' %}

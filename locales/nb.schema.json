@@ -56,8 +56,8 @@
       "name": "Sosiale medier",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X \/ Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -388,7 +388,7 @@
           "label": "Liten"
         },
         "options__2": {
-          "label": "Middels"
+          "label": "Medie"
         },
         "options__3": {
           "label": "Stor"
@@ -617,7 +617,7 @@
             "label": "Portrett"
           },
           "options__3": {
-            "label": "Firkant"
+            "label": "Kvadratisk"
           },
           "info": "Legg til bilder ved å redigere samlingene dine. [Finn ut mer](https:\/\/help.shopify.com\/manual\/products\/collections)"
         },
@@ -743,7 +743,7 @@
             "label": "Portrett"
           },
           "options__3": {
-            "label": "Firkant"
+            "label": "Kvadratisk"
           }
         },
         "show_secondary_image": {
@@ -1060,7 +1060,7 @@
             "label": "Liten"
           },
           "options__3": {
-            "label": "Middels"
+            "label": "Medie"
           },
           "info": "Bruk et bilde med størrelsesforhold 3:2 for best resultat. [Finn ut mer](https:\/\/help.shopify.com\/manual\/shopify-admin\/productivity-tools\/image-editor#understanding-image-aspect-ratio)",
           "options__4": {
@@ -1202,7 +1202,7 @@
             "label": "Liten"
           },
           "options__3": {
-            "label": "Middels"
+            "label": "Medie"
           },
           "label": "Bildehøyde",
           "options__4": {
@@ -1224,7 +1224,7 @@
             "label": "Liten"
           },
           "options__2": {
-            "label": "Middels"
+            "label": "Medie"
           },
           "options__3": {
             "label": "Stor"
@@ -1344,7 +1344,7 @@
                 "label": "Liten"
               },
               "options__2": {
-                "label": "Middels"
+                "label": "Medie"
               },
               "options__3": {
                 "label": "Stor"
@@ -1372,7 +1372,7 @@
                 "label": "Liten"
               },
               "options__3": {
-                "label": "Middels"
+                "label": "Medie"
               },
               "info": "Bruk et bilde med størrelsesforhold 16:9 for best resultat. [Finn ut mer](https:\/\/help.shopify.com\/manual\/shopify-admin\/productivity-tools\/image-editor#understanding-image-aspect-ratio)",
               "options__4": {
@@ -1449,7 +1449,7 @@
             "label": "Liten"
           },
           "options__3": {
-            "label": "Middels"
+            "label": "Medie"
           },
           "options__4": {
             "label": "Stor"
@@ -1509,7 +1509,7 @@
             "label": "Portrett"
           },
           "options__3": {
-            "label": "Firkant"
+            "label": "Kvadratisk"
           }
         },
         "show_secondary_image": {
@@ -1568,10 +1568,6 @@
             "option_2": "Standard",
             "option_3": "Bulk"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Aktiver knapp for hurtigtillegging",
-          "info": "Optimal med popup- eller handlekurvskuff-typen."
         }
       }
     },
@@ -1612,7 +1608,7 @@
             "label": "Portrett"
           },
           "options__3": {
-            "label": "Firkant"
+            "label": "Kvadratisk"
           },
           "info": "Legg til bilder ved å redigere samlingene dine. [Finn ut mer](https:\/\/help.shopify.com\/manual\/products\/collections)"
         },
@@ -1686,7 +1682,7 @@
           "name": "Variantvelger",
           "settings": {
             "picker_type": {
-              "label": "Type",
+              "label": "Stil",
               "options__1": {
                 "label": "Rullegardin"
               },
@@ -1951,7 +1947,7 @@
               "label": "Bildeforhold",
               "options": {
                 "option_1": "Portrett",
-                "option_2": "Firkant"
+                "option_2": "Kvadratisk"
               }
             },
             "enable_quick_add": {
@@ -2088,7 +2084,7 @@
             "label": "Liten"
           },
           "options__2": {
-            "label": "Middels"
+            "label": "Medie"
           },
           "options__3": {
             "label": "Stor"
@@ -2156,7 +2152,7 @@
             "label": "Portrett"
           },
           "options__3": {
-            "label": "Firkant"
+            "label": "Kvadratisk"
           }
         },
         "show_secondary_image": {
@@ -2227,7 +2223,7 @@
             "label": "Portrett"
           },
           "options__3": {
-            "label": "Firkant"
+            "label": "Kvadratisk"
           },
           "options__4": {
             "label": "Sirkel"
@@ -2452,7 +2448,7 @@
                 "label": "Liten"
               },
               "options__2": {
-                "label": "Middels"
+                "label": "Medie"
               },
               "options__3": {
                 "label": "Stor"
@@ -2561,7 +2557,7 @@
           "name": "Variantvelger",
           "settings": {
             "picker_type": {
-              "label": "Type",
+              "label": "Stil",
               "options__1": {
                 "label": "Rullegardin"
               },
@@ -2700,7 +2696,7 @@
             "label": "Liten"
           },
           "options__3": {
-            "label": "Middels"
+            "label": "Medie"
           },
           "options__4": {
             "label": "Stor"
@@ -2825,7 +2821,7 @@
             "label": "Liten"
           },
           "options__3": {
-            "label": "Middels"
+            "label": "Medie"
           },
           "options__4": {
             "label": "Stor"
@@ -3235,7 +3231,7 @@
             "label": "Portrett"
           },
           "options__3": {
-            "label": "Firkant"
+            "label": "Kvadratisk"
           }
         },
         "show_secondary_image": {
@@ -3276,7 +3272,7 @@
             "label": "Liten"
           },
           "options__3": {
-            "label": "Middels"
+            "label": "Medie"
           },
           "options__4": {
             "label": "Stor"
@@ -3288,7 +3284,7 @@
             "label": "Liten"
           },
           "options__2": {
-            "label": "Middels"
+            "label": "Medie"
           },
           "options__3": {
             "label": "Stor"
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "Mobillayout"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Liten"
-          },
-          "options__2": {
-            "label": "Middels"
-          },
-          "options__3": {
-            "label": "Stor"
-          },
-          "label": "Overskriftsstørrelse"
         }
       },
       "blocks": {

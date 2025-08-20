@@ -56,8 +56,8 @@
       "name": "SNS",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X \/ Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -1568,10 +1568,6 @@
             "option_2": "スタンダード",
             "option_3": "一括"
           }
-        },
-        "enable_quick_buy": {
-          "label": "「クイック追加」ボタンを有効にする",
-          "info": "ポップアップやドロワーカートのタイプに最適です。"
         }
       }
     },
@@ -1678,7 +1674,7 @@
           "name": "バリエーションピッカー",
           "settings": {
             "picker_type": {
-              "label": "タイプ",
+              "label": "スタイル",
               "options__1": {
                 "label": "ドロップダウン"
               },
@@ -2561,7 +2557,7 @@
           "name": "バリエーションピッカー",
           "settings": {
             "picker_type": {
-              "label": "タイプ",
+              "label": "スタイル",
               "options__1": {
                 "label": "ドロップダウン"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "モバイルのレイアウト"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "小"
-          },
-          "options__2": {
-            "label": "中"
-          },
-          "options__3": {
-            "label": "大"
-          },
-          "label": "見出しのサイズ"
         }
       },
       "blocks": {

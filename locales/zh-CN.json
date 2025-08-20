@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "在 Facebook 上共享",
-        "share_on_twitter": "在 Twitter 上发推文",
+        "share_on_twitter": "在 X 上分享",
         "share_on_pinterest": "固定在 Pinterest 上"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -177,8 +177,7 @@
       },
       "taxes_included": "已含税费。",
       "duties_included": "已含关税。",
-      "duties_and_taxes_included": "已含关税和税费。",
-      "include_taxes": "含税费。"
+      "duties_and_taxes_included": "已含关税和税费。"
     },
     "modal": {
       "label": "媒体图库"
@@ -304,11 +303,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "已含关税。结账时计算税费、折扣和<a href=\"{{ link }}\">运费<\/a>。",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "已含关税。结账时计算税费、折扣和运费。",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "结账时计算税费、折扣和<a href=\"{{ link }}\">运费<\/a>。",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "结账时计算税费、折扣和运费。",
-      "taxes_and_shipping_policy_at_checkout_html": "结账时计算的税费、折扣和<a href=\"{{ link }}\">运费<\/a>",
-      "taxes_included_but_shipping_at_checkout": "含税费以及结账时计算的运费和折扣",
-      "taxes_included_and_shipping_policy_html": "含税费。结账时计算的<a href=\"{{ link }}\">运费<\/a>和折扣。",
-      "taxes_and_shipping_at_checkout": "结账时计算的税费、折扣和运费"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "结账时计算税费、折扣和运费。"
     },
     "footer": {
       "payment": "付款方式"

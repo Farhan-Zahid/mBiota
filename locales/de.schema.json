@@ -56,8 +56,8 @@
       "name": "Social Media",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X \/ Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -264,7 +264,7 @@
         "cart_drawer": {
           "header": "Warenkorbeinschub",
           "collection": {
-            "label": "Kategorie",
+            "label": "Kollektion",
             "info": "Sichtbar, wenn der Warenkorbeinschub leer ist."
           }
         }
@@ -538,7 +538,7 @@
         },
         "card_styles": {
           "label": "Kartendesign",
-          "info": "Das Design von Produkten, Kategorien und Blogkarten kann in den Theme-Einstellungen aktualisiert werden.",
+          "info": "Das Design von Produkten, Kollektionen und Blogkarten kann in den Theme-Einstellungen aktualisiert werden.",
           "options__1": {
             "label": "Individuelle Kartendesigns verwenden"
           },
@@ -602,7 +602,7 @@
       }
     },
     "collection-list": {
-      "name": "Kategorieliste",
+      "name": "Kollektionsliste",
       "settings": {
         "title": {
           "label": "Überschrift",
@@ -617,15 +617,15 @@
             "label": "Porträt"
           },
           "options__3": {
-            "label": "Quadratisch"
+            "label": "Quadrat"
           },
-          "info": "Bearbeite deine Kategorien, um Bilder hinzuzufügen. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/products\/collections)"
+          "info": "Bearbeite deine Kollektionen, um Bilder hinzuzufügen. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/products\/collections)"
         },
         "swipe_on_mobile": {
           "label": "Wischen auf Mobilgeräten aktivieren"
         },
         "show_view_all": {
-          "label": "Aktiviere die Schaltfläche \"Alle anzeigen\", wenn die Liste mehr Kategorien enthält, als angezeigt werden"
+          "label": "Aktiviere die Schaltfläche \"Alle anzeigen\", wenn die Liste mehr Kollektionen enthält, als angezeigt werden"
         },
         "columns_desktop": {
           "label": "Anzahl der Spalten auf dem Desktop"
@@ -654,7 +654,7 @@
         }
       },
       "presets": {
-        "name": "Kategorieliste"
+        "name": "Kollektionsliste"
       }
     },
     "contact-form": {
@@ -716,7 +716,7 @@
       }
     },
     "featured-collection": {
-      "name": "Vorgestellte Kategorie",
+      "name": "Vorgestellte Kollektion",
       "settings": {
         "title": {
           "label": "Überschrift",
@@ -729,7 +729,7 @@
           "label": "Maximal anzuzeigende Produkte"
         },
         "show_view_all": {
-          "label": "\"Alles anzeigen\" aktivieren, wenn die Kategorie mehr Produkte enthält, als angezeigt werden"
+          "label": "\"Alles anzeigen\" aktivieren, wenn die Kollektion mehr Produkte enthält, als angezeigt werden"
         },
         "header": {
           "content": "Produktkarte"
@@ -743,7 +743,7 @@
             "label": "Porträt"
           },
           "options__3": {
-            "label": "Quadratisch"
+            "label": "Quadrat"
           }
         },
         "show_secondary_image": {
@@ -767,7 +767,7 @@
           "label": "Beschreibung"
         },
         "show_description": {
-          "label": "Kategoriebeschreibung im Adminbereich anzeigen"
+          "label": "Kollektionsbeschreibung im Adminbereich anzeigen"
         },
         "description_style": {
           "label": "Beschreibungsstil",
@@ -816,7 +816,7 @@
         }
       },
       "presets": {
-        "name": "Vorgestellte Kategorie"
+        "name": "Vorgestellte Kollektion"
       }
     },
     "footer": {
@@ -1473,16 +1473,16 @@
       "name": "Artikel"
     },
     "main-collection-banner": {
-      "name": "Kategoriebanner",
+      "name": "Kollektionsbanner",
       "settings": {
         "paragraph": {
-          "content": "Bearbeite deine Kategorien, um eine Beschreibung oder ein Bild hinzuzufügen. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/products\/collections\/collection-layout)"
+          "content": "Bearbeite deine Kollektion, um eine Beschreibung oder ein Bild hinzuzufügen. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/products\/collections\/collection-layout)"
         },
         "show_collection_description": {
-          "label": "Kategoriebeschreibung anzeigen"
+          "label": "Kollektionsbeschreibung anzeigen"
         },
         "show_collection_image": {
-          "label": "Kategoriebild anzeigen",
+          "label": "Kollektionsbild anzeigen",
           "info": "Verwende für Bilder ein Seitenverhältnis von 16:9 für optimale Ergebnisse. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/shopify-admin\/productivity-tools\/image-editor#understanding-image-aspect-ratio)"
         }
       }
@@ -1495,7 +1495,7 @@
         },
         "enable_filtering": {
           "label": "Filtern aktivieren",
-          "info": "Passe Filter mit der App Search & Discovery an. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/online-store\/search-and-discovery\/filters)"
+          "info": "Passe Filter mit der Search & Discovery-App an. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/online-store\/search-and-discovery\/filters)"
         },
         "enable_sorting": {
           "label": "Sortieren aktivieren"
@@ -1509,7 +1509,7 @@
             "label": "Porträt"
           },
           "options__3": {
-            "label": "Quadratisch"
+            "label": "Quadrat"
           }
         },
         "show_secondary_image": {
@@ -1526,7 +1526,7 @@
         },
         "enable_tags": {
           "label": "Filtern aktivieren",
-          "info": "Passe Filter mit der App Search & Discovery an. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/online-store\/search-and-discovery\/filters)"
+          "info": "Passe Filter mit der Search & Discovery-App an. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/online-store\/search-and-discovery\/filters)"
         },
         "show_rating": {
           "label": "Produktbewertung anzeigen",
@@ -1568,22 +1568,18 @@
             "option_2": "Standard",
             "option_3": "Sammelaktion"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Schaltfläche zum schnellen Hinzufügen aktivieren",
-          "info": "Optimal bei Warenkörben des Typs Pop-up oder Einschub."
         }
       }
     },
     "main-list-collections": {
-      "name": "Listenseite für Kategorien",
+      "name": "Listenseite für Kollektionen",
       "settings": {
         "title": {
           "label": "Überschrift",
           "default": "Kollektionen"
         },
         "sort": {
-          "label": "Kategorien sortieren nach:",
+          "label": "Kollektionen sortieren nach:",
           "options__1": {
             "label": "Alphabetisch, A-Z"
           },
@@ -1612,9 +1608,9 @@
             "label": "Porträt"
           },
           "options__3": {
-            "label": "Quadratisch"
+            "label": "Quadrat"
           },
-          "info": "Bearbeite deine Kategorien, um Bilder hinzuzufügen. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/products\/collections)"
+          "info": "Bearbeite deine Kollektionen, um Bilder hinzuzufügen. [Mehr Informationen](https:\/\/help.shopify.com\/manual\/products\/collections)"
         },
         "columns_desktop": {
           "label": "Anzahl der Spalten auf dem Desktop"
@@ -1686,7 +1682,7 @@
           "name": "Variantenauswahl",
           "settings": {
             "picker_type": {
-              "label": "Art",
+              "label": "Optik",
               "options__1": {
                 "label": "Dropdown"
               },
@@ -1951,7 +1947,7 @@
               "label": "Bildverhältnis",
               "options": {
                 "option_1": "Hochformat",
-                "option_2": "Quadratisch"
+                "option_2": "Quadrat"
               }
             },
             "enable_quick_add": {
@@ -2156,7 +2152,7 @@
             "label": "Porträt"
           },
           "options__3": {
-            "label": "Quadratisch"
+            "label": "Quadrat"
           }
         },
         "show_secondary_image": {
@@ -2227,7 +2223,7 @@
             "label": "Porträt"
           },
           "options__3": {
-            "label": "Quadratisch"
+            "label": "Quadrat"
           },
           "options__4": {
             "label": "Kreis"
@@ -2561,7 +2557,7 @@
           "name": "Variantenauswahl",
           "settings": {
             "picker_type": {
-              "label": "Art",
+              "label": "Optik",
               "options__1": {
                 "label": "Dropdown"
               },
@@ -3235,7 +3231,7 @@
             "label": "Hochformat"
           },
           "options__3": {
-            "label": "Quadratisch"
+            "label": "Quadrat"
           }
         },
         "show_secondary_image": {
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "Mobiles Layout"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Klein"
-          },
-          "options__2": {
-            "label": "Mittel"
-          },
-          "options__3": {
-            "label": "Groß"
-          },
-          "label": "Größe der Überschrift"
         }
       },
       "blocks": {

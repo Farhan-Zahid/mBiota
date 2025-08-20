@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Partilhar no Facebook",
-        "share_on_twitter": "Twittar no Twitter",
+        "share_on_twitter": "Partilhar no X",
         "share_on_pinterest": "Marcar com um pin no Pinterest"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -178,8 +178,7 @@
       },
       "taxes_included": "Impostos incluídos.",
       "duties_included": "Encargos incluídos.",
-      "duties_and_taxes_included": "Encargos e impostos incluídos.",
-      "include_taxes": "Imposto incluído."
+      "duties_and_taxes_included": "Encargos e impostos incluídos."
     },
     "modal": {
       "label": "Galeria de conteúdo multimédia"
@@ -314,11 +313,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "Encargos incluídos. Impostos, descontos e <a href=\"{{ link }}\">envio<\/a> calculados na finalização da compra.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Encargos incluídos. Impostos, descontos e envio calculados na finalização da compra.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Impostos, descontos e <a href=\"{{ link }}\">envio<\/a> calculados na finalização da compra.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "Impostos, descontos e envio calculados na finalização da compra.",
-      "taxes_and_shipping_policy_at_checkout_html": "Impostos, descontos e <a href=\"{{ link }}\">envio<\/a> calculados na finalização da compra",
-      "taxes_included_but_shipping_at_checkout": "Imposto incluído, envio e descontos calculados na finalização da compra",
-      "taxes_included_and_shipping_policy_html": "Imposto incluído. <a href=\"{{ link }}\">Envio<\/a> e descontos calculados na finalização da compra.",
-      "taxes_and_shipping_at_checkout": "Impostos, descontos e envio calculados na finalização da compra"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "Impostos, descontos e envio calculados na finalização da compra."
     },
     "footer": {
       "payment": "Métodos de pagamento"

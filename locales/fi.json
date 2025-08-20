@@ -13,11 +13,11 @@
     "social": {
       "alt_text": {
         "share_on_facebook": "Jaa Facebookissa",
-        "share_on_twitter": "Twiittaa Twitterissä",
+        "share_on_twitter": "Jaa X:ssä",
         "share_on_pinterest": "Pinnaa Pinterestissä"
       },
       "links": {
-        "twitter": "Twitter",
+        "twitter": "X (Twitter)",
         "facebook": "Facebook",
         "pinterest": "Pinterest",
         "instagram": "Instagram",
@@ -177,8 +177,7 @@
       "product_variants": "Tuoteversiot",
       "taxes_included": "Sisältää verot.",
       "duties_included": "Sisältää tullit.",
-      "duties_and_taxes_included": "Sisältää tullit ja verot.",
-      "include_taxes": "Sisältää veron."
+      "duties_and_taxes_included": "Sisältää tullit ja verot."
     },
     "modal": {
       "label": "Mediagalleria"
@@ -304,11 +303,7 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "Sisältää tullit. Verot, alennukset ja <a href=\"{{ link }}\">toimituskulut<\/a> lasketaan kassalla.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Sisältää tullit. Verot, alennukset ja toimituskulut lasketaan kassalla.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Verot, alennukset ja <a href=\"{{ link }}\">toimituskulut<\/a> lasketaan kassalla.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "Verot, alennukset ja toimituskulut lasketaan kassalla.",
-      "taxes_and_shipping_policy_at_checkout_html": "Verot, alennukset ja <a href=\"{{ link }}\">toimituskulut<\/a> lasketaan kassalla",
-      "taxes_included_but_shipping_at_checkout": "Sisältää veron; toimituskulut ja alennukset lasketaan kassalla",
-      "taxes_included_and_shipping_policy_html": "Sisältää veron. <a href=\"{{ link }}\">Toimituskulut<\/a> ja alennukset lasketaan kassalla.",
-      "taxes_and_shipping_at_checkout": "Verot, alennukset ja toimituskulut lasketaan kassalla"
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "Verot, alennukset ja toimituskulut lasketaan kassalla."
     },
     "footer": {
       "payment": "Maksutavat"

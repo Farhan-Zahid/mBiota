@@ -250,8 +250,8 @@
           "content": "Social accounts"
         },
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X \/ Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -867,7 +867,7 @@
           "name": "Variant picker",
           "settings": {
             "picker_type": {
-              "label": "Type",
+              "label": "Style",
               "options__1": {
                 "label": "Dropdown"
               },
@@ -1194,9 +1194,6 @@
         },
         "image_2": {
           "label": "Second image"
-        },
-        "image_mobile": {
-          "label": "Mobile image"
         },
         "image_overlay_opacity": {
           "label": "Image overlay opacity"
@@ -1626,18 +1623,6 @@
         },
         "header_mobile": {
           "content": "Mobile Layout"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Small"
-          },
-          "options__2": {
-            "label": "Medium"
-          },
-          "options__3": {
-            "label": "Large"
-          },
-          "label": "Heading size"
         }
       },
       "blocks": {
@@ -1893,10 +1878,6 @@
           "options__2": {
             "label": "2 columns"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Enable quick add button",
-          "info": "Optimal with popup or drawer cart type."
         }
       }
     },
@@ -2045,7 +2026,7 @@
           "name": "Variant picker",
           "settings": {
             "picker_type": {
-              "label": "Type",
+              "label": "Style",
               "options__1": {
                 "label": "Dropdown"
               },

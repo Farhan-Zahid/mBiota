@@ -56,8 +56,8 @@
       "name": "Sosyal medya",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X\/Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -1568,10 +1568,6 @@
             "option_2": "Standart",
             "option_3": "Toplu"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Hızlı ekleme düğmesini etkinleştir",
-          "info": "Açılır pencere ve çekmece sepet türü için optimumdur."
         }
       }
     },
@@ -1686,7 +1682,7 @@
           "name": "Varyasyon seçici",
           "settings": {
             "picker_type": {
-              "label": "Tür",
+              "label": "Stil",
               "options__1": {
                 "label": "Açılır liste"
               },
@@ -2561,7 +2557,7 @@
           "name": "Varyasyon seçici",
           "settings": {
             "picker_type": {
-              "label": "Tür",
+              "label": "Stil",
               "options__1": {
                 "label": "Açılır menü"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "Mobil Düzen"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Küçük"
-          },
-          "options__2": {
-            "label": "Orta"
-          },
-          "options__3": {
-            "label": "Büyük"
-          },
-          "label": "Başlık boyutu"
         }
       },
       "blocks": {

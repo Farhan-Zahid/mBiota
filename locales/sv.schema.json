@@ -56,8 +56,8 @@
       "name": "Sociala medier",
       "settings": {
         "social_twitter_link": {
-          "label": "Twitter",
-          "info": "https:\/\/twitter.com\/shopify"
+          "label": "X \/ Twitter",
+          "info": "https:\/\/x.com\/shopify"
         },
         "social_facebook_link": {
           "label": "Facebook",
@@ -1568,10 +1568,6 @@
             "option_2": "Standard",
             "option_3": "Bulk"
           }
-        },
-        "enable_quick_buy": {
-          "label": "Aktivera knapp för snabb tilläggning",
-          "info": "Optimal med varukorg av popup- eller lådtyp."
         }
       }
     },
@@ -1678,7 +1674,7 @@
           "name": "Variantväljare",
           "settings": {
             "picker_type": {
-              "label": "Typ",
+              "label": "Stil",
               "options__1": {
                 "label": "Rullgardinsmeny"
               },
@@ -2561,7 +2557,7 @@
           "name": "Variantväljare",
           "settings": {
             "picker_type": {
-              "label": "Typ",
+              "label": "Stil",
               "options__1": {
                 "label": "Rullgardinsmeny"
               },
@@ -3372,18 +3368,6 @@
         },
         "header_mobile": {
           "content": "Mobil layout"
-        },
-        "heading_size": {
-          "options__1": {
-            "label": "Liten"
-          },
-          "options__2": {
-            "label": "Medel"
-          },
-          "options__3": {
-            "label": "Stor"
-          },
-          "label": "Rubrikstorlek"
         }
       },
       "blocks": {
